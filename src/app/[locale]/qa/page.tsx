@@ -9,7 +9,7 @@ import { isLocale, type Locale } from '@/lib/i18n';
 import { timeAgo, parseTags } from '@/lib/utils';
 import { notFound } from 'next/navigation';
 
-export const dynamic = 'force-dynamic';
+export const dynamic = 'force-static';
 
 export default async function QAPage({
   params,
@@ -31,9 +31,7 @@ export default async function QAPage({
           <h1 className="text-3xl md:text-4xl font-bold">{messages.qa.title}</h1>
           <p className="text-muted-foreground mt-2">{questions.length} questions · Technical Q&A for the robotics community</p>
         </div>
-        <Button asChild>
-          <Link href={`${prefix}/qa/ask`}>{messages.qa.ask}</Link>
-        </Button>
+        <Link className="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2" href={`${prefix}/qa/ask`}>{messages.qa.ask}</Link>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">

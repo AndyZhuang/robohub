@@ -9,7 +9,11 @@ import { getMessages } from '@/lib/messages';
 import { isLocale, type Locale } from '@/lib/i18n';
 import { formatPrice, safeJson, parseTags, timeAgo } from '@/lib/utils';
 
-export const dynamic = 'force-dynamic';
+export const dynamic = 'auto';
+export async function generateStaticParams() {
+  const rows = query<{ slug: string }>(`SELECT slug FROM products WHERE status = 'active'`);
+  return rows.map((r) => ({ slug: r.slug }));
+}
 
 export default async function ProductDetailPage({
   params,
@@ -19,6 +23,7 @@ export default async function ProductDetailPage({
   const { locale, slug } = await params;
   if (!isLocale(locale)) notFound();
   const messages = getMessages(locale);
+  const t = messages;
   const prefix = `/${locale}`;
 
   const product = queryOne<any>(
@@ -47,55 +52,72 @@ export default async function ProductDetailPage({
     [product.id, product.brand_id, product.category_id]
   );
 
-  // Related Q&A
-  const relatedQ = query<any>(
-    `SELECT id, title, vote_count, answer_count FROM questions
-     WHERE title LIKE ? OR body LIKE ?
-     ORDER BY vote_count DESC LIMIT 3`,
-    [`%${product.model || product.name}%`, `%${product.brand_name || ''}%`]
-  );
+  // Related Q&A — match by product tags + brand short name + model short token
+  const productTags = parseTags(product.tags);
+  const brandShort = (product.brand_name || '').split(/\s+/)[0] || '';
+  const modelShort = (product.model || '').split(/\s+/)[0] || '';
+  // Build a list of search tokens, deduped, dropping anything < 3 chars (avoids spurious matches)
+  const tokens = [...new Set([...productTags, brandShort, modelShort].filter((t) => t && t.length >= 3))];
+  let relatedQ: any[] = [];
+  if (tokens.length > 0) {
+    const matchClauses = tokens.map(() => '(title LIKE ? OR body LIKE ? OR tags LIKE ?)').join(' OR ');
+    const matchParams = tokens.flatMap((t) => [`%${t}%`, `%${t}%`, `%"${t}"%`]);
+    relatedQ = query<any>(
+      `SELECT id, title, vote_count, answer_count FROM questions
+       WHERE ${matchClauses}
+       ORDER BY vote_count DESC LIMIT 3`,
+      matchParams
+    );
+  }
 
-  // Related Wiki
-  const relatedWiki = query<any>(
-    `SELECT id, title, slug, excerpt FROM wiki_pages
-     WHERE title LIKE ? OR body LIKE ?
-     ORDER BY view_count DESC LIMIT 3`,
-    [`%${product.brand_name || ''}%`, `%${product.category_name || ''}%`]
-  );
+  // Related Wiki — match by brand short name + category name + product tags
+  let relatedWiki: any[] = [];
+  if (tokens.length > 0) {
+    const wikiTokens = [...new Set([brandShort, product.category_name, ...productTags].filter((t) => t && t.length >= 3))];
+    const wikiClauses = wikiTokens.map(() => '(title LIKE ? OR body LIKE ? OR category LIKE ?)').join(' OR ');
+    const wikiParams = wikiTokens.flatMap((t) => [`%${t}%`, `%${t}%`, `%${t}%`]);
+    relatedWiki = query<any>(
+      `SELECT id, title, slug, excerpt FROM wiki_pages
+       WHERE ${wikiClauses}
+       ORDER BY view_count DESC LIMIT 3`,
+      wikiParams
+    );
+  }
 
   return (
     <div className="container py-8">
-      <Link href={`${prefix}/products`} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground mb-6">
-        <ArrowLeft className="w-4 h-4" /> {messages.product.all_products}
+      <Link href={`${prefix}/products`} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground mb-6 group">
+        <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" /> {messages.product.all_products}
       </Link>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
         {/* Main */}
         <div className="lg:col-span-2 space-y-6">
-          <div className="aspect-video bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-800 dark:to-slate-900 rounded-lg flex items-center justify-center text-9xl">
-            {product.condition === 'used' ? '🦾' : product.condition === 'refurbished' ? '♻️' : '🤖'}
+          <div className="aspect-video rounded-2xl bg-gradient-to-br from-cyan-500/10 via-blue-500/10 to-violet-500/10 dark:from-cyan-500/20 dark:via-blue-500/20 dark:to-violet-500/20 flex items-center justify-center relative overflow-hidden border">
+            <div className="absolute inset-0 hero-grid opacity-50" />
+            <span className="text-[10rem] drop-shadow-2xl relative">{product.condition === 'used' ? '🦾' : product.condition === 'refurbished' ? '♻️' : '🤖'}</span>
           </div>
 
           <div>
-            <div className="flex items-center gap-2 mb-2">
-              {product.condition === 'used' && <Badge variant="warning">Used</Badge>}
-              {product.condition === 'refurbished' && <Badge variant="success">Refurbished</Badge>}
-              {product.condition === 'new' && <Badge variant="default">New</Badge>}
+            <div className="flex items-center gap-2 mb-3 flex-wrap">
+              {product.condition === 'used' && <Badge variant="warning">{t.product.condition_used}</Badge>}
+              {product.condition === 'refurbished' && <Badge variant="success">{t.product.condition_refurbished}</Badge>}
+              {product.condition === 'new' && <Badge>{t.product.condition_new}</Badge>}
               {product.category_icon && <Badge variant="outline">{product.category_icon} {product.category_name}</Badge>}
             </div>
-            <h1 className="text-3xl md:text-4xl font-bold">{product.name}</h1>
-            <p className="text-lg text-muted-foreground mt-2">{product.tagline}</p>
-            <div className="flex flex-wrap items-center gap-4 mt-4 text-sm text-muted-foreground">
-              <span className="flex items-center gap-1"><MapPin className="w-4 h-4" />{product.location || '—'}</span>
-              {product.year && <span className="flex items-center gap-1"><Calendar className="w-4 h-4" />{product.year}</span>}
-              <span className="flex items-center gap-1"><Package className="w-4 h-4" />Model: {product.model || '—'}</span>
+            <h1 className="text-3xl md:text-5xl font-bold mb-2 tracking-tight">{product.name}</h1>
+            <p className="text-lg text-muted-foreground">{product.tagline}</p>
+            <div className="flex flex-wrap items-center gap-4 mt-5 text-sm text-muted-foreground">
+              <span className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-muted/60"><MapPin className="w-3.5 h-3.5" />{product.location || '—'}</span>
+              {product.year && <span className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-muted/60"><Calendar className="w-3.5 h-3.5" />{product.year}</span>}
+              <span className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-muted/60"><Package className="w-3.5 h-3.5" />{product.model || '—'}</span>
             </div>
           </div>
 
           <Card>
             <CardHeader><CardTitle>{messages.product.description}</CardTitle></CardHeader>
             <CardContent>
-              <p className="text-muted-foreground whitespace-pre-line">{product.description}</p>
+              <p className="text-muted-foreground whitespace-pre-line leading-relaxed">{product.description}</p>
             </CardContent>
           </Card>
 
@@ -104,9 +126,9 @@ export default async function ProductDetailPage({
             <CardContent>
               <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
                 {Object.entries(specs).map(([key, val]) => (
-                  <div key={key} className="border-l-2 border-primary/30 pl-3">
+                  <div key={key} className="border-l-2 border-primary/40 pl-3 hover:border-primary transition-colors">
                     <div className="text-xs text-muted-foreground uppercase tracking-wide">{key.replace(/_/g, ' ')}</div>
-                    <div className="font-medium">{String(val)}</div>
+                    <div className="font-medium mt-0.5">{String(val)}</div>
                   </div>
                 ))}
               </div>
@@ -118,8 +140,8 @@ export default async function ProductDetailPage({
               <CardHeader><CardTitle className="flex items-center gap-2"><Tag className="w-4 h-4" /> Tags</CardTitle></CardHeader>
               <CardContent>
                 <div className="flex flex-wrap gap-2">
-                  {tags.map((t) => (
-                    <Badge key={t} variant="secondary">{t}</Badge>
+                  {tags.map((tag) => (
+                    <Badge key={tag} variant="secondary" className="hover:bg-primary/10 hover:text-primary transition-colors cursor-pointer">{tag}</Badge>
                   ))}
                 </div>
               </CardContent>
@@ -129,28 +151,27 @@ export default async function ProductDetailPage({
 
         {/* Sidebar */}
         <aside className="space-y-4">
-          <Card>
+          <Card className="sticky top-20">
             <CardContent className="p-6">
-              <div className="text-3xl font-bold text-primary mb-1">
+              <div className="text-4xl font-bold gradient-text mb-1">
                 {formatPrice(product.price, product.currency)}
               </div>
               {product.brand_name && (
-                <div className="text-sm text-muted-foreground mb-4">by {product.brand_name}</div>
+                <div className="text-sm text-muted-foreground mb-5">by {product.brand_name}</div>
               )}
-              <Button asChild className="w-full" size="lg">
-                <Link href={`${prefix}/products/${product.slug}?action=rfq`}>
+              <Link href={`${prefix} className="w-full gap-2 glow inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50"/products/${product.slug}?action=rfq`}>
+                  <MessageSquare className="w-4 h-4" />
                   {messages.product.request_quote}
                 </Link>
-              </Button>
               <div className="text-xs text-muted-foreground mt-4 text-center">
-                {product.rfq_count || 0} inquiries · {product.view_count || 0} views
+                {product.rfq_count || 0} {messages.product.inquiry_count} · {product.view_count || 0} {messages.product.view_count}
               </div>
             </CardContent>
           </Card>
 
           {related.length > 0 && (
             <Card>
-              <CardHeader><CardTitle>Related</CardTitle></CardHeader>
+              <CardHeader><CardTitle>{t.product.related_projects || 'Related'}</CardTitle></CardHeader>
               <CardContent>
                 <div className="space-y-2">
                   {related.map((r) => (

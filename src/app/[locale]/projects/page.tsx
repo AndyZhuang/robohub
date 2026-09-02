@@ -8,7 +8,7 @@ import { isLocale, type Locale } from '@/lib/i18n';
 import { formatNumber, parseTags } from '@/lib/utils';
 import { notFound } from 'next/navigation';
 
-export const dynamic = 'force-dynamic';
+export const dynamic = 'force-static';
 
 const CATEGORY_LABELS: Record<string, { en: string; zh: string; icon: string }> = {
   humanoid: { en: 'Humanoids', zh: '人形机器人', icon: '🧍' },

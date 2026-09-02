@@ -9,7 +9,11 @@ import { getMessages } from '@/lib/messages';
 import { isLocale, type Locale } from '@/lib/i18n';
 import { timeAgo, parseTags } from '@/lib/utils';
 
-export const dynamic = 'force-dynamic';
+export const dynamic = 'force-static';
+export async function generateStaticParams() {
+  const rows = query<{ id: string }>(`SELECT id FROM questions`);
+  return rows.map((r) => ({ id: r.id }));
+}
 
 export default async function QuestionDetailPage({
   params,
@@ -23,8 +27,6 @@ export default async function QuestionDetailPage({
 
   const question = queryOne<any>(`SELECT * FROM questions WHERE id = ?`, [id]);
   if (!question) notFound();
-
-  try { run('UPDATE questions SET view_count = view_count + 1 WHERE id = ?', [id]); } catch {}
 
   const author = queryOne<any>(`SELECT name, image, reputation FROM users WHERE id = ?`, [question.author_id]);
   const answers = query<any>(`SELECT a.*, u.name as author_name, u.reputation as author_rep FROM answers a LEFT JOIN users u ON a.author_id = u.id WHERE a.question_id = ? ORDER BY a.is_accepted DESC, a.vote_count DESC`, [id]);
@@ -43,8 +45,8 @@ export default async function QuestionDetailPage({
             <h1 className="text-2xl md:text-3xl font-bold">{question.title}</h1>
             <div className="flex items-center gap-3 mt-2 text-sm text-muted-foreground">
               <span>{timeAgo(question.created_at)}</span>
-              <span className="flex items-center gap-1"><Eye className="w-3 h-3" />{question.view_count} views</span>
-              <span className="flex items-center gap-1"><TrendingUp className="w-3 h-3" />{question.vote_count} votes</span>
+              <span className="flex items-center gap-1"><Eye className="w-3 h-3" />{question.view_count} {messages.qa.views}</span>
+              <span className="flex items-center gap-1"><TrendingUp className="w-3 h-3" />{question.vote_count} {messages.qa.votes}</span>
             </div>
             <div className="flex flex-wrap gap-2 mt-3">
               {qTags.map((t) => (
@@ -54,7 +56,7 @@ export default async function QuestionDetailPage({
           </div>
 
           <Card>
-            <CardContent className="p-6 prose max-w-none dark:prose-invert">
+            <CardContent className="p-6">
               <pre className="whitespace-pre-wrap font-sans bg-transparent p-0 m-0 text-sm leading-relaxed">{question.body}</pre>
             </CardContent>
           </Card>
@@ -62,24 +64,22 @@ export default async function QuestionDetailPage({
           <div>
             <h2 className="text-xl font-semibold mb-4">{answers.length} {messages.qa.answers}</h2>
             <div className="space-y-4">
-              {answers.map((a) => (
+              {answers.map((a: any) => (
                 <Card key={a.id} className={a.is_accepted ? 'border-green-500 border-2' : ''}>
                   <CardContent className="p-6">
-                    {a.is_accepted && (
+                    {a.is_accepted ? (
                       <div className="flex items-center gap-2 text-green-600 dark:text-green-400 text-sm font-medium mb-3">
                         <CheckCircle className="w-4 h-4" /> {messages.qa.accepted}
                       </div>
-                    )}
+                    ) : null}
                     <pre className="whitespace-pre-wrap font-sans text-sm leading-relaxed">{a.body}</pre>
                     <div className="mt-4 pt-4 border-t flex items-center justify-between">
                       <div className="text-sm text-muted-foreground">
                         <span className="font-medium text-foreground">{a.author_name || 'Anonymous'}</span> · {timeAgo(a.created_at)}
                       </div>
-                      <div className="flex items-center gap-2">
-                        <Button size="sm" variant="ghost">
-                          <ThumbsUp className="w-3 h-3 mr-1" /> {a.vote_count}
-                        </Button>
-                      </div>
+                      <Button size="sm" variant="ghost">
+                        <ThumbsUp className="w-3 h-3 mr-1" /> {a.vote_count}
+                      </Button>
                     </div>
                   </CardContent>
                 </Card>

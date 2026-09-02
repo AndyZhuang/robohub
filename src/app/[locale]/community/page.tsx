@@ -8,7 +8,7 @@ import { isLocale, type Locale } from '@/lib/i18n';
 import { timeAgo } from '@/lib/utils';
 import { notFound } from 'next/navigation';
 
-export const dynamic = 'force-dynamic';
+export const dynamic = 'force-static';
 
 const CAT_LABELS: Record<string, { en: string; zh: string; icon: any }> = {
   general: { en: 'General', zh: '综合', icon: MessageCircle },

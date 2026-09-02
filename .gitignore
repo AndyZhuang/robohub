@@ -1,28 +1,16 @@
-node_modules
-.next
-.turbo
-out
-build
-dist
-
-# env
-.env*.local
-.env
-
-# data
-data/*.db
-data/*.db-*
-data/uploads
-
-# logs
-*.log
-npm-debug.log*
-
-# OS
+.next/
+.next-*
+out/
+node_modules/
 .DS_Store
-Thumbs.db
-
-# IDE
-.vscode
-.idea
-*.swp
+*.log
+.env.local
+data/*.db-shm
+data/*.db-wal
+data/*.db
+tmp-*.log
+tests/*.bak
+src/app/**/QADetailClient.tsx.bak
+src/app/**/AboutClient.tsx.bak
+*.bak
+.robohub-deploy-src/

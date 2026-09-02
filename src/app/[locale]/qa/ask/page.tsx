@@ -18,6 +18,9 @@ export default async function AskQuestionPage({
   if (!isLocale(locale)) notFound();
   const messages = getMessages(locale);
   const prefix = `/${locale}`;
+  const linkBtnCls = 'inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-10 px-4 py-2';
+  const linkBtnPrimary = `${linkBtnCls} bg-primary text-primary-foreground hover:bg-primary/90`;
+  const linkBtnOutline = `${linkBtnCls} border border-input bg-background hover:bg-accent hover:text-accent-foreground`;
 
   return (
     <div className="container py-8 max-w-3xl">
@@ -35,15 +38,15 @@ export default async function AskQuestionPage({
       <Card>
         <CardContent className="p-6 space-y-4">
           <div>
-            <Label htmlFor="title">Title</Label>
+            <Label htmlFor="title">{messages.qa.ask_title}</Label>
             <Input id="title" placeholder={messages.qa.ask_title_placeholder} className="mt-2" />
           </div>
           <div>
-            <Label htmlFor="body">Body</Label>
+            <Label htmlFor="body">{messages.qa.ask_body}</Label>
             <Textarea id="body" rows={12} placeholder={messages.qa.ask_body_placeholder} className="mt-2 font-mono text-sm" />
           </div>
           <div>
-            <Label htmlFor="tags">Tags (comma-separated)</Label>
+            <Label htmlFor="tags">{messages.qa.ask_tags}</Label>
             <Input id="tags" placeholder="ros2, humanoid, unitree" className="mt-2" />
           </div>
 
@@ -52,14 +55,12 @@ export default async function AskQuestionPage({
               {locale === 'zh' ? '需要先登录才能提问' : 'Sign in to post your question'}
             </p>
             <div className="flex gap-2">
-              <Button variant="outline" asChild>
-                <Link href={`${prefix}/qa`}>{messages.common.cancel}</Link>
-              </Button>
-              <Button asChild>
-                <Link href={`${prefix}/auth/login`}>
-                  {messages.nav.signin}
-                </Link>
-              </Button>
+              <Link href={`${prefix}/qa`} className={linkBtnOutline}>
+                {messages.common.cancel}
+              </Link>
+              <Link href={`${prefix}/auth/login`} className={linkBtnPrimary}>
+                {messages.nav.signin}
+              </Link>
             </div>
           </div>
         </CardContent>

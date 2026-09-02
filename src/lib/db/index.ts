@@ -21,6 +21,7 @@ const sqlite = global.__sqlite ?? new DatabaseSync(DB_PATH);
 if (process.env.NODE_ENV !== 'production') global.__sqlite = sqlite;
 
 sqlite.exec('PRAGMA journal_mode = WAL');
+sqlite.exec('PRAGMA busy_timeout = 30000');
 sqlite.exec('PRAGMA foreign_keys = ON');
 
 export type Row = Record<string, any>;

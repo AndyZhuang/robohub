@@ -9,7 +9,11 @@ import { getMessages } from '@/lib/messages';
 import { isLocale, type Locale } from '@/lib/i18n';
 import { formatNumber, timeAgo, safeJson } from '@/lib/utils';
 
-export const dynamic = 'force-dynamic';
+export const dynamic = 'auto';
+export async function generateStaticParams() {
+  const rows = query<{ slug: string }>(`SELECT slug FROM wiki_pages`);
+  return rows.map((r) => ({ slug: r.slug }));
+}
 
 const CATEGORY_LABELS: Record<string, { en: string; zh: string }> = {
   robot: { en: 'Robot', zh: '机器人' },
@@ -61,7 +65,7 @@ export default async function WikiArticlePage({
 
           <Card>
             <CardContent className="p-8">
-              <div className="wiki-content" dangerouslySetInnerHTML={{ __html: renderMarkdown(body) }} />
+              <pre className="wiki-content whitespace-pre-wrap font-sans text-sm leading-relaxed">{body}</pre>
             </CardContent>
           </Card>
         </article>
@@ -69,18 +73,18 @@ export default async function WikiArticlePage({
         <aside className="space-y-4">
           <Card>
             <CardContent className="p-6">
-              <h3 className="font-semibold mb-3">About this article</h3>
+              <h3 className="font-semibold mb-3">{messages.wiki.about_article}</h3>
               <dl className="space-y-2 text-sm">
                 <div className="flex justify-between">
-                  <dt className="text-muted-foreground">Category</dt>
+                  <dt className="text-muted-foreground">{messages.wiki.article_category}</dt>
                   <dd>{locale === 'zh' ? label.zh : label.en}</dd>
                 </div>
                 <div className="flex justify-between">
-                  <dt className="text-muted-foreground">Revisions</dt>
-                  <dd>{page.revision_count}</dd>
+                  <dt className="text-muted-foreground">{messages.wiki.history}</dt>
+                  <dd>{page.revision_count} {messages.wiki.revisions}</dd>
                 </div>
                 <div className="flex justify-between">
-                  <dt className="text-muted-foreground">Contributors</dt>
+                  <dt className="text-muted-foreground">{messages.wiki.contributors}</dt>
                   <dd>{page.contributor_count}</dd>
                 </div>
               </dl>

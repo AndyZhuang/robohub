@@ -9,7 +9,11 @@ import { getMessages } from '@/lib/messages';
 import { isLocale, type Locale } from '@/lib/i18n';
 import { formatNumber, parseTags, timeAgo } from '@/lib/utils';
 
-export const dynamic = 'force-dynamic';
+export const dynamic = 'auto';
+export async function generateStaticParams() {
+  const rows = query<{ slug: string }>(`SELECT slug FROM projects`);
+  return rows.map((r) => ({ slug: r.slug }));
+}
 
 export default async function ProjectDetailPage({
   params,
@@ -72,25 +76,19 @@ export default async function ProjectDetailPage({
           <Card>
             <CardContent className="p-6 space-y-3">
               {project.github_url && (
-                <Button asChild className="w-full">
-                  <a href={project.github_url} target="_blank" rel="noopener noreferrer">
+                <a href={project.github_url} className="w-full inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50" target="_blank" rel="noopener noreferrer">
                     <Github className="w-4 h-4 mr-2" /> {messages.project.view_github}
                   </a>
-                </Button>
               )}
               {project.website_url && (
-                <Button asChild variant="outline" className="w-full">
-                  <a href={project.website_url} target="_blank" rel="noopener noreferrer">
+                <a href={project.website_url} className="w-full inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50" target="_blank" rel="noopener noreferrer">
                     <ExternalLink className="w-4 h-4 mr-2" /> Website
                   </a>
-                </Button>
               )}
               {relatedProducts.length > 0 && (
-                <Button asChild variant="secondary" className="w-full">
-                  <Link href={`${prefix}/products`}>
+                <Link href={`${prefix} className="w-full inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50"/products`}>
                     <ShoppingCart className="w-4 h-4 mr-2" /> {messages.project.buy_parts}
                   </Link>
-                </Button>
               )}
             </CardContent>
           </Card>
