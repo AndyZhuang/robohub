@@ -34,7 +34,13 @@
     "featured_projects": "趋势项目",
     "featured_wiki": "热门词条",
     "five_pillars": "五大模块，一个平台",
-    "five_pillars_sub": "机器人产业链需要的一切,都在这里。再也不用在 Reddit、GitHub、厂商网站和 Slack 之间来回跳。"
+    "five_pillars_sub": "机器人产业链需要的一切,都在这里。再也不用在 Reddit、GitHub、厂商网站和 Slack 之间来回跳。",
+    "pillar_marketplace": "全新、二手、翻新机器人",
+    "pillar_qa": "一线工程师的技术问答",
+    "pillar_wiki": "机器人与标准百科全书",
+    "pillar_projects": "可直接 Fork 的开源项目",
+    "pillar_community": "讨论、招聘与作品展示",
+    "pillar_ai": "秒出匹配的选型清单"
   },
   "product": {
     "title": "商品中心",
@@ -219,5 +225,12 @@
     "partners_text": "加入合作伙伴计划,与全球机器人社区共同成长。",
     "api_text": "通过我们的公开 REST API 访问 RoboHub 数据。",
     "advertise_text": "触达 5 万 + 机器人行业从业者,了解广告合作机会。"
+  },
+  "footer": {
+    "platform": "平台",
+    "resources": "资源",
+    "business": "商业合作",
+    "subscribe": "订阅更新",
+    "subscribe_text": "机器人行业动态,直达邮箱。"
   }
 }

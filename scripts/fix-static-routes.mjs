@@ -51,3 +51,21 @@ for (const f of walk(OUT)) {
 const total = walk(OUT).reduce((s, f) => s + fs.statSync(f).size, 0);
 console.log(`trimmed: ${removed} RSC payloads removed, ${created} route mirrors created`);
 console.log(`final size: ${(total / 1024 / 1024).toFixed(1)} MB`);
+
+// 3. drop redundant nested mirrors (<route>/index/index.html) left by repeated runs
+let nested = 0;
+(function clean(d) {
+  for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+    if (!e.isDirectory()) continue;
+    const p = path.join(d, e.name);
+    if (fs.existsSync(path.join(p, 'index', 'index.html'))) {
+      fs.rmSync(path.join(p, 'index'), { recursive: true, force: true });
+      nested++;
+    }
+    clean(p);
+  }
+})(OUT);
+const files = walk(OUT);
+const finalSize = files.reduce((s, f) => s + fs.statSync(f).size, 0);
+console.log(`cleaned ${nested} nested mirrors`);
+console.log(`FINAL: ${files.length} files, ${(finalSize / 1024 / 1024).toFixed(1)} MB`);

@@ -34,7 +34,13 @@
     "featured_projects": "Trending Projects",
     "featured_wiki": "Popular Wiki Pages",
     "five_pillars": "Five modules, one platform",
-    "five_pillars_sub": "Everything the robotics industry needs in one place. No more jumping between Reddit, GitHub, vendor sites, and Slack."
+    "five_pillars_sub": "Everything the robotics industry needs in one place. No more jumping between Reddit, GitHub, vendor sites, and Slack.",
+    "pillar_marketplace": "New, used & refurbished robots",
+    "pillar_qa": "Technical Q&A from practitioners",
+    "pillar_wiki": "Encyclopedia of robots & standards",
+    "pillar_projects": "Open-source you can fork",
+    "pillar_community": "Discussions, jobs & showcases",
+    "pillar_ai": "Get a matched shortlist instantly"
   },
   "product": {
     "title": "Marketplace",
@@ -219,5 +225,12 @@
     "partners_text": "Join our partner program and grow with the global robotics community.",
     "api_text": "Access RoboHub's data via our public REST API.",
     "advertise_text": "Reach 50,000+ robotics professionals. Inquire about advertising opportunities."
+  },
+  "footer": {
+    "platform": "Platform",
+    "resources": "Resources",
+    "business": "For Business",
+    "subscribe": "Stay updated",
+    "subscribe_text": "Robot industry news, straight to your inbox."
   }
 }

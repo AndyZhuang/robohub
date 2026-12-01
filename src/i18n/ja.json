@@ -34,7 +34,13 @@
     "featured_projects": "トレンドのプロジェクト",
     "featured_wiki": "人気の記事",
     "five_pillars": "5 つのモジュール、1 つのプラットフォーム",
-    "five_pillars_sub": "ロボット産業に必要なすべてを一箇所に。Reddit、GitHub、ベンダーサイト、Slack の間を行き来する必要はもうありません。"
+    "five_pillars_sub": "ロボット産業に必要なすべてを一箇所に。Reddit、GitHub、ベンダーサイト、Slack の間を行き来する必要はもうありません。",
+    "pillar_marketplace": "新品・中古・整備済ロボット",
+    "pillar_qa": "実践者による技術Q&A",
+    "pillar_wiki": "ロボットと規格の百科事典",
+    "pillar_projects": "Forkできるオープンソース",
+    "pillar_community": "議論・求人・作品展示",
+    "pillar_ai": "最適な候補を瞬時に提示"
   },
   "product": {
     "title": "マーケットプレイス",
@@ -219,5 +225,12 @@
     "partners_text": "パートナープログラムに参加し、グローバルロボットコミュニティと共に成長しましょう。",
     "api_text": "公開 REST API で RoboHub のデータにアクセス。",
     "advertise_text": "5 万人以上のロボット業界関係者にリーチ。広告掲載についてお問い合わせください。"
+  },
+  "footer": {
+    "platform": "プラットフォーム",
+    "resources": "リソース",
+    "business": "法人向け",
+    "subscribe": "最新情報",
+    "subscribe_text": "ロボット業界のニュースを毎週お届け。"
   }
 }

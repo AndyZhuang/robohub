@@ -125,12 +125,12 @@ export default async function HomePage({
             <p className="text-muted-foreground max-w-2xl mx-auto">{messages.home.five_pillars_sub}</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-            <PillarCard href={`${prefix}/products`} icon={<ShoppingCart className="w-6 h-6" />} title={messages.nav.products} desc={t.product.subtitle} colorClass="acc-marketplace" />
-            <PillarCard href={`${prefix}/qa`} icon={<MessageSquare className="w-6 h-6" />} title={messages.nav.qa} desc={t.qa.subtitle} colorClass="acc-qa" />
-            <PillarCard href={`${prefix}/wiki`} icon={<BookOpen className="w-6 h-6" />} title={messages.nav.wiki} desc={t.wiki.subtitle} colorClass="acc-wiki" />
-            <PillarCard href={`${prefix}/projects`} icon={<Code2 className="w-6 h-6" />} title={messages.nav.projects} desc={t.project.subtitle} colorClass="acc-projects" />
-            <PillarCard href={`${prefix}/community`} icon={<Users className="w-6 h-6" />} title={messages.nav.community} desc={t.community.subtitle} colorClass="acc-community" />
-            <PillarCard href={`${prefix}/ai`} icon={<Sparkles className="w-6 h-6" />} title={messages.nav.ai} desc={t.ai.subtitle} colorClass="acc-ai" />
+            <PillarCard href={`${prefix}/products`} icon={<ShoppingCart className="w-6 h-6" />} title={messages.nav.products} desc={t.home.pillar_marketplace} colorClass="acc-marketplace" />
+            <PillarCard href={`${prefix}/qa`} icon={<MessageSquare className="w-6 h-6" />} title={messages.nav.qa} desc={t.home.pillar_qa} colorClass="acc-qa" />
+            <PillarCard href={`${prefix}/wiki`} icon={<BookOpen className="w-6 h-6" />} title={messages.nav.wiki} desc={t.home.pillar_wiki} colorClass="acc-wiki" />
+            <PillarCard href={`${prefix}/projects`} icon={<Code2 className="w-6 h-6" />} title={messages.nav.projects} desc={t.home.pillar_projects} colorClass="acc-projects" />
+            <PillarCard href={`${prefix}/community`} icon={<Users className="w-6 h-6" />} title={messages.nav.community} desc={t.home.pillar_community} colorClass="acc-community" />
+            <PillarCard href={`${prefix}/ai`} icon={<Sparkles className="w-6 h-6" />} title={messages.nav.ai} desc={t.home.pillar_ai} colorClass="acc-ai" />
           </div>
         </div>
       </section>

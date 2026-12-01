@@ -46,7 +46,7 @@ export function Footer({ locale, messages }: FooterProps) {
           </div>
 
           <div className="col-span-1 md:col-span-2">
-            <h4 className="font-semibold text-sm mb-4">{messages.nav.products}</h4>
+            <h4 className="font-semibold text-sm mb-4">{messages.footer.platform}</h4>
             <ul className="space-y-2.5 text-sm text-muted-foreground">
               <li><Link href={`${prefix}/products`} className="hover:text-foreground transition-colors">{messages.nav.products}</Link></li>
               <li><Link href={`${prefix}/qa`} className="hover:text-foreground transition-colors">{messages.nav.qa}</Link></li>
@@ -57,7 +57,7 @@ export function Footer({ locale, messages }: FooterProps) {
           </div>
 
           <div className="col-span-1 md:col-span-2">
-            <h4 className="font-semibold text-sm mb-4">{messages.nav.ai}</h4>
+            <h4 className="font-semibold text-sm mb-4">{messages.footer.resources}</h4>
             <ul className="space-y-2.5 text-sm text-muted-foreground">
               <li><Link href={`${prefix}/ai`} className="hover:text-foreground transition-colors flex items-center gap-1.5"><Sparkles className="w-3.5 h-3.5" /> {messages.nav.ai}</Link></li>
               <li><Link href={`${prefix}/search`} className="hover:text-foreground transition-colors">{messages.common.search_placeholder}</Link></li>
@@ -68,7 +68,7 @@ export function Footer({ locale, messages }: FooterProps) {
           </div>
 
           <div className="col-span-2 md:col-span-2">
-            <h4 className="font-semibold text-sm mb-4">{messages.about.partners_title}</h4>
+            <h4 className="font-semibold text-sm mb-4">{messages.footer.business}</h4>
             <ul className="space-y-2.5 text-sm text-muted-foreground">
               <li><Link href={`${prefix}/dashboard/products/new`} className="hover:text-foreground transition-colors">{messages.nav.sell}</Link></li>
               <li><Link href={`${prefix}/about/partners`} className="hover:text-foreground transition-colors">{messages.about.partners_title}</Link></li>
@@ -78,10 +78,8 @@ export function Footer({ locale, messages }: FooterProps) {
           </div>
 
           <div className="col-span-2 md:col-span-2">
-            <h4 className="font-semibold text-sm mb-4">Stay updated</h4>
-            <p className="text-sm text-muted-foreground mb-3">
-              {locale === 'zh' ? '订阅我们的 newsletter,获取行业最新动态。' : 'Subscribe to our newsletter for industry updates.'}
-            </p>
+            <h4 className="font-semibold text-sm mb-4">{messages.footer.subscribe}</h4>
+            <p className="text-sm text-muted-foreground mb-3">{messages.footer.subscribe_text}</p>
             <NewsletterForm
               placeholder="you@example.com"
               cta={locale === 'zh' ? '已订阅,感谢!' : 'Subscribed — thank you!'}

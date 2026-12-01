@@ -34,7 +34,13 @@
     "featured_projects": "트렌드 프로젝트",
     "featured_wiki": "인기 문서",
     "five_pillars": "5개 모듈, 1개 플랫폼",
-    "five_pillars_sub": "로봇 산업에 필요한 모든 것을 한 곳에. Reddit, GitHub, 벤더 사이트, Slack 사이를 오갈 필요 없음."
+    "five_pillars_sub": "로봇 산업에 필요한 모든 것을 한 곳에. Reddit, GitHub, 벤더 사이트, Slack 사이를 오갈 필요 없음.",
+    "pillar_marketplace": "신품·중고·리퍼 로봇",
+    "pillar_qa": "현업 엔지니어의 기술 Q&A",
+    "pillar_wiki": "로봇·표준 백과사전",
+    "pillar_projects": "즉시 Fork 가능한 오픈소스",
+    "pillar_community": "토론·채용·쇼케이스",
+    "pillar_ai": "딱 맞는 후보를 즉시"
   },
   "product": {
     "title": "마켓플레이스",
@@ -219,5 +225,12 @@
     "partners_text": "파트너 프로그램에 참여하여 글로벌 로봇 커뮤니티와 함께 성장하세요.",
     "api_text": "공개 REST API 로 RoboHub 데이터에 접근.",
     "advertise_text": "5 만 명 이상의 로봇 업계 종사자에게 도달. 광고 문의를 받습니다."
+  },
+  "footer": {
+    "platform": "플랫폼",
+    "resources": "리소스",
+    "business": "비즈니스",
+    "subscribe": "업데이트 받기",
+    "subscribe_text": "로봇 산업 뉴스를 매주 받아보세요."
   }
 }
