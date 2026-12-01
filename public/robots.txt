@@ -1,0 +1,50 @@
+User-agent: *
+Allow: /
+Disallow: /zh/auth/
+Disallow: /ja/auth/
+Disallow: /ko/auth/
+Disallow: /en/auth/
+Disallow: /dashboard/
+Disallow: /*/dashboard/
+
+# AI crawlers — welcome, this is the point
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+Sitemap: https://robohub.ai/sitemap.xml

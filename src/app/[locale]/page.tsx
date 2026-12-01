@@ -1,13 +1,31 @@
 import Link from 'next/link';
-import { ArrowRight, MessageSquare, BookOpen, ShoppingCart, Code2, Users, Sparkles, TrendingUp, Zap, Cpu, Wrench, Heart, Bot } from 'lucide-react';
+import type { Metadata } from 'next';
+import { ArrowRight, MessageSquare, BookOpen, ShoppingCart, Code2, Users, Sparkles, TrendingUp, Cpu, Wrench, Heart } from 'lucide-react';
 import { query, queryOne } from '@/lib/db';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { Card, CardContent } from '@/components/ui/card';
+import { JsonLd } from '@/components/seo/JsonLd';
 import { getMessages } from '@/lib/messages';
 import { isLocale, type Locale } from '@/lib/i18n';
 import { formatPrice, formatNumber, timeAgo } from '@/lib/utils';
 import { notFound } from 'next/navigation';
+import { pageMeta, SITE_URL } from '@/lib/seo';
+import { itemListSchema } from '@/lib/schemas';
+
+export const dynamic = 'force-static';
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  if (!isLocale(locale)) return {};
+  const m = getMessages(locale);
+  return pageMeta({
+    locale: locale as Locale,
+    path: '',
+    title: m.home.hero_title,
+    description: m.home.hero_subtitle,
+    keywords: ['robotics platform', 'robot marketplace', 'robot Q&A', 'robotics wiki', 'open source robots', 'buy robot online'],
+  });
+}
 
 export default async function HomePage({
   params,
@@ -19,6 +37,7 @@ export default async function HomePage({
   const messages = getMessages(locale);
   const t = messages;
   const prefix = `/${locale}`;
+  const safeLocale = locale as Locale;
 
   const featuredProducts = query<any>(`
     SELECT p.*, b.name as brand_name
@@ -39,15 +58,24 @@ export default async function HomePage({
   const questionCount = queryOne<any>(`SELECT COUNT(*) as c FROM questions`)?.c || 0;
   const projectCount = queryOne<any>(`SELECT COUNT(*) as c FROM projects`)?.c || 0;
 
+  const itemList = itemListSchema({
+    locale: safeLocale,
+    path: '',
+    name: t.home.featured_products,
+    items: featuredProducts.map((p) => ({ name: p.name, url: `${SITE_URL}${prefix}/products/${p.slug}` })),
+  });
+
   return (
     <div className="flex flex-col">
+      <JsonLd data={itemList} />
+
       {/* HERO */}
       <section className="relative overflow-hidden border-b">
         <div className="absolute inset-0 hero-grid" />
         <div className="absolute inset-0 hero-glow" />
         <div className="container relative py-20 md:py-28 lg:py-32">
           <div className="max-w-4xl">
-            <Badge variant="outline" className="mb-6 border-primary/30 bg-primary/5 px-3 py-1 text-sm animate-fade-in">
+            <Badge variant="outline" className="mb-6 border-primary/30 bg-primary/5 px-3 py-1 text-sm">
               <Sparkles className="w-3.5 h-3.5 mr-1.5 text-amber-500" />
               {messages.home.hero_badge}
             </Badge>
@@ -58,19 +86,25 @@ export default async function HomePage({
               {messages.home.hero_subtitle}
             </p>
             <div className="flex flex-wrap gap-3">
-              <Link href={`${prefix} className="gap-2 glow shadow-lg inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50"/products`}>
+              <Button asChild size="lg" className="gap-2 glow shadow-lg">
+                <Link href={`${prefix}/products`}>
                   <ShoppingCart className="w-4 h-4" />
                   {messages.home.hero_cta_explore}
                   <ArrowRight className="w-4 h-4" />
                 </Link>
-              <Link href={`${prefix} className="gap-2 glass inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50"/ai`}>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="gap-2 glass">
+                <Link href={`${prefix}/ai`}>
                   <Sparkles className="w-4 h-4 text-violet-500" />
                   {messages.home.hero_cta_ai}
                 </Link>
-              <Link href={`${prefix} className="gap-2 inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50"/dashboard/products/new`}>
+              </Button>
+              <Button asChild size="lg" variant="ghost" className="gap-2">
+                <Link href={`${prefix}/dashboard/products/new`}>
                   <Wrench className="w-4 h-4" />
                   {messages.home.hero_cta_sell}
                 </Link>
+              </Button>
             </div>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-14 pt-10 border-t border-border/50">
@@ -194,7 +228,7 @@ export default async function HomePage({
       <section className="py-12 border-b bg-muted/20">
         <div className="container">
           <h3 className="text-xs font-semibold text-muted-foreground mb-6 text-center uppercase tracking-[0.2em]">
-            {t.common.view_all} · {allBrands.length} {t.home.stats_brands}
+            {allBrands.length} {t.home.stats_brands}
           </h3>
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
             {allBrands.map((b) => (

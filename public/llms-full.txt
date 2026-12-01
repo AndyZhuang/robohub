@@ -1,0 +1,995 @@
+# RoboHub — Full Content Corpus
+
+> Generated for AI retrieval. Every page's text content, no navigation chrome.
+
+## Marketplace (21 listings)
+
+### KUKA KR 16 R1610 Arc Welding
+URL: https://robohub.ai/en/products/kuka-kr-16-r1610-arc-welding
+Brand: — | Model: — | Price: USD 21500 | Condition: refurbished
+
+Refurbished KUKA KR 16 R1610 6-axis industrial robot. Originally from a Tier-1 automotive supplier. Tested with full diagnostics. Includes KRC4 controller, teach pendant (KUKA smartPAD), and 6 months warranty. Ideal for arc welding, material handling, and machine tending.
+
+### ABB IRB 1200 7kg Compact Industrial Arm
+URL: https://robohub.ai/en/products/abb-irb-1200-7kg-compact-industrial-arm
+Brand: — | Model: — | Price: USD 38000 | Condition: new
+
+New ABB IRB 1200 with IRC5 controller. Industry-leading path accuracy. 7kg payload makes it ideal for electronics assembly, polishing, and small-parts machine tending. Includes 1-year manufacturer warranty.
+
+### Universal Robots UR30 Heavy Payload Cobot
+URL: https://robohub.ai/en/products/universal-robots-ur30-heavy-payload-cobot
+Brand: — | Model: — | Price: USD 46500 | Condition: new
+
+New Universal Robots UR30 cobot. The heaviest payload in the UR lineup. Ideal for machine tending, palletizing, and heavy material handling. Includes the new PolyScope 5+ software, force-torque sensor, and safety-rated category 3 PLd. 1-year warranty.
+
+### Unitree G1 Humanoid Robot (Basic)
+URL: https://robohub.ai/en/products/unitree-g1-humanoid-robot-basic
+Brand: — | Model: — | Price: USD 17990 | Condition: new
+
+Unitree G1 humanoid robot. The most affordable full-body humanoid on the market. 43 degrees of freedom. Compatible with ROS2, Unitree SDK, and simulation (Isaac Lab, MuJoCo). Perfect for embodied AI research, education, and secondary development.
+
+### Unitree H2 Humanoid Robot (Full-Scale)
+URL: https://robohub.ai/en/products/unitree-h2-humanoid-robot-full-scale
+Brand: — | Model: — | Price: USD 29900 | Condition: new
+
+Unitree H2 — the new flagship humanoid. Full-scale adult-size, dexterous hands, advanced locomotion. Designed for industrial pilots and high-end research. Lead time 6-8 weeks.
+
+### Unitree Go2 Quadruped Robot (Pro)
+URL: https://robohub.ai/en/products/unitree-go2-quadruped-robot-pro
+Brand: — | Model: — | Price: USD 2800 | Condition: new
+
+Unitree Go2 Pro quadruped robot. The world's most popular robot dog. Comes with 4D LiDAR, 4D mmWave radar, depth camera. ROS2 support, Unitree SDK, LiDAR SLAM. Battery 2-4 hours depending on load. Excellent for research and patrol.
+
+### Boston Dynamics Spot (Explorer)
+URL: https://robohub.ai/en/products/boston-dynamics-spot-explorer
+Brand: — | Model: — | Price: USD 150000 | Condition: new
+
+Boston Dynamics Spot Explorer. The industry standard for autonomous inspection. Comes with depth cameras, IMU, and Spot ARM option. Tested in oil rigs, construction sites, and public safety scenarios. SDK + ROS2 integration.
+
+### Fourier GR-1 Humanoid Robot
+URL: https://robohub.ai/en/products/fourier-gr-1-humanoid-robot
+Brand: — | Model: — | Price: USD 25000 | Condition: new
+
+Fourier GR-1 humanoid robot. 44 degrees of force-controlled joints. Originally developed for rehabilitation, now adopted for industrial pilots. Comprehensive SDK supports reinforcement learning and imitation learning workflows.
+
+### Pudu BellaBot Pro Service Robot
+URL: https://robohub.ai/en/products/pudu-bellabot-pro-service-robot
+Brand: — | Model: — | Price: USD 12000 | Condition: new
+
+Pudu BellaBot Pro — the world's most popular food delivery robot. Multi-robot coordination via PUDU scheduler, dual SLAM, 4 trays, 10-hour battery. Trusted by 60,000+ restaurants globally. SDK + ROS2 available.
+
+### AgiBot 远征 A2 Humanoid Robot
+URL: https://robohub.ai/en/products/agibot-a2-humanoid-robot
+Brand: — | Model: — | Price: USD 35000 | Condition: new
+
+AgiBot 远征 A2 — industrial-grade humanoid from 智元机器—  49 DOF, integrated with industrial sensors and tooling. Supports SDK + ROS2. Used in factory pilots and embodied AI research.
+
+### Yaskawa Motoman GP180-120 Industrial Arm
+URL: https://robohub.ai/en/products/yaskawa-motoman-gp180-120-industrial-arm
+Brand: — | Model: — | Price: USD 58000 | Condition: new
+
+Yaskawa Motoman GP180-120. 120kg payload, 2702mm reach. New YRC1000 controller. Excellent for heavy material handling, machine tending, and palletizing. 1-year manufacturer warranty.
+
+### FANUC CRX-10iA/L Collaborative Robot
+URL: https://robohub.ai/en/products/fanuc-crx-10ial-collaborative-robot
+Brand: — | Model: — | Price: USD 35000 | Condition: new
+
+FANUC CRX-10iA/L collaborative robot. The easy-to-use cobot. Drag-to-teach programming, tablet interface, no-code setup. Perfect for small businesses entering automation.
+
+### UBTECH Walker S2 Industrial Humanoid
+URL: https://robohub.ai/en/products/ubtech-walker-s2-industrial-humanoid
+Brand: — | Model: — | Price: USD 42000 | Condition: new
+
+UBTECH Walker S2 — the first humanoid designed for the AutoFactory. 52 degrees of freedom, auto battery swap, integrated with WMS/MES. Used in BYD and Foxconn pilots.
+
+### DJI Matrice 350 RTK Industrial Drone
+URL: https://robohub.ai/en/products/dji-matrice-350-rtk-industrial-drone
+Brand: — | Model: — | Price: USD 13200 | Condition: new
+
+DJI Matrice 350 RTK — the new flagship industrial drone. 55 minutes max flight time, IP55 rating, O3 Enterprise transmission, 6-direction sensing. Supports Zenmuse H20T, L2 LiDAR, P1 photogrammetry. Trusted by surveyors, public safety, and energy inspection worldwide.
+
+### Elephant Robotics myCobot 280 Pi
+URL: https://robohub.ai/en/products/elephant-robotics-mycobot-280-pi
+Brand: — | Model: — | Price: USD 999 | Condition: new
+
+myCobot 280 Pi — the most popular educational cobot. 6-DOF, 250g payload, Raspberry Pi 4B integrated. Runs ROS2 natively. Python + Blockly programming. Perfect for AI/ML education and lightweight research.
+
+### Omron TM12S Cobot with Vision
+URL: https://robohub.ai/en/products/omron-tm12s-cobot-with-vision
+Brand: — | Model: — | Price: USD 32000 | Condition: new
+
+Omron TM12S collaborative robot with built-in vision system. Landmark vision software. 12kg payload, 1300mm reach. No external controller needed — vision and motion in one box.
+
+### Used ABB IRB 6640 235kg Heavy Industrial
+URL: https://robohub.ai/en/products/used-abb-irb-6640-235kg-heavy-industrial
+Brand: — | Model: — | Price: USD 48000 | Condition: used
+
+Used ABB IRB 6640 with 235kg payload, 2550mm reach. Tested with full diagnostics. Comes with IRC5 controller and 6-month warranty. Ideal for foundries, forging, and heavy machine tending.
+
+### Techman TM5-700 Collaborative Robot
+URL: https://robohub.ai/en/products/techman-tm5-700-collaborative-robot
+Brand: — | Model: — | Price: USD 22000 | Condition: new
+
+Techman TM5-700 — compact collaborative robot with built-in vision. 6kg payload, 700mm reach. TMflow software is intuitive for non-programmers. Used in 50+ countries for assembly and inspection.
+
+### Realman RM75-B 7-DOF Cobot Arm
+URL: https://robohub.ai/en/products/realman-rm75-b-7-dof-cobot-arm
+Brand: — | Model: — | Price: USD 3800 | Condition: new
+
+Realman RM75-B — 7-DOF collaborative robot arm, an affordable alternative to high-end 7-DOF arms. 5kg payload, 610mm reach. ROS2 + MoveIt support. Open source SDK.
+
+### Used FANUC M-16iB 20kg Industrial Arm
+URL: https://robohub.ai/en/products/used-fanuc-m-16ib-20kg-industrial-arm
+Brand: — | Model: — | Price: USD 18500 | Condition: used
+
+Used FANUC M-16iB with R-30iA controller. 20kg payload, 1667mm reach. Fully tested and inspected. Comes with 6-month warranty. Great value for high-payload applications.
+
+### DJI Robomaster EP Core Educational Robot
+URL: https://robohub.ai/en/products/dji-robomaster-ep-core-educational-robot
+Brand: — | Model: — | Price: USD 750 | Condition: new
+
+DJI Robomaster EP Core — the educational ground robot. Mecanum wheels for omnidirectional motion, 4WD, mechanical arm, gripper, infrared + depth sensors. Python + Scratch + ROS support. Popular in STEM education worldwide.
+
+
+## Wiki (17 articles)
+
+### ROS — Robot Operating System
+URL: https://robohub.ai/en/wiki/ros-robot-operating-system
+Category: technology
+
+Robot Operating System ROS ROS is an open-source robotics middleware suite. While not a real operating system, it provides services designed for a heterogeneous computer cluster such as hardware abstraction, low-level device control, implementation of commonly used functionality, message-passing between processes, and package management. ROS 1 vs ROS 2 ROS 1 final release: ROS Noetic, EOL 2025 was based on a single-master architecture with XML-RPC. It worked but had limitations for production: - Single point of failure in the ROS Master - No real-time guarantees - Poor support for multi-robot systems ROS 2 current: Jazzy Jalisco, Kilted Kaiju, Lyrical Luth LTS is built on DDS Data Distribution Service and addresses these issues: - No master node, peer-to-peer discovery - Real-time capable - Production-grade security - Cross-platform: Linux, Windows, macOS, RTOS Major Distributions as of 2026 - Lyrical Luth LTS, until 2031 — Ubuntu 26.04, Windows 11 - Jazzy Jalisco LTS — Ubuntu 24.04, Windows 10 - Kilted Kaiju non-LTS — for cutting-edge features Core Concepts - Nodes : processes that perform computation - Topics : named buses for async message passing pub/sub - Services : synchronous request/reply - Actions : long-running tasks with feedback and preemption - Parameters : dynamic configuration The Ecosystem ROS is supported by: - Open Robotics / Open Source Robotics Foundation OSRF - Industry: NVIDIA, Intel, Amazon RoboMaker , Microsoft, Canonical - Major hardware: Universal Robots, Clearpath, Husarion, ADLink, all Unitree, Fourier, AgiBot - Most humanoid robots released 2024+ ship with ROS 2 support
+
+### SLAM — Simultaneous Localization and Mapping
+URL: https://robohub.ai/en/wiki/slam-simultaneous-localization-mapping
+Category: technology
+
+SLAM — Simultaneous Localization and Mapping SLAM is the computational problem of constructing or updating a map of an unknown environment while simultaneously keeping track of an agent's location within it. It is a foundational technology in mobile robotics. Approaches LiDAR SLAM - 2D LiDAR : gmapping, Hector SLAM, Karto SLAM — for ground robots - 3D LiDAR : LOAM, LIO-SAM, FAST-LIO2, HDL-Graph-SLAM — for 3D mapping - Range finders give precise distance measurements but struggle with featureless walls Visual SLAM - Monocular : ORB-SLAM3, DSO — single camera, scale ambiguous - Stereo : S-PTAM, ORB-SLAM2 stereo - RGB-D : RTAB-Map, ElasticFusion, KinectFusion — depth-aware - Visual-Inertial VIO : VINS-Mono, OKVIS, ORB-SLAM3-VI — fused with IMU Modern Multi-Sensor - LIO-SAM / FAST-LIO2 : LiDAR + IMU tightly coupled - VINS-Fusion : Visual + IMU + GPS - NVBLOX : NVIDIA's GPU-accelerated 3D reconstruction The Loop Closure Problem Recognizing previously visited places is the SLAM system's hardest challenge. When the robot returns to a known location, the system must correct accumulated drift. Methods: - Bag-of-Words DBoW2, DBoW3 - NetVLAD deep learning place recognition - Scan-context LiDAR-specific Production Reality Real-world SLAM deployment requires: - Sensor calibration LiDAR-IMU, camera-IMU extrinsics - Loop closure tuning false positives are catastrophic - Robust front-ends that handle dynamic obstacles - Multi-session mapping for incremental updates - Long-term localization for re-localization after hours/days
+
+### Collaborative Robots (Cobots) and ISO/TS 15066 Safety
+URL: https://robohub.ai/en/wiki/cobots-collaborative-robots-safety
+Category: standard
+
+Cobots and Safety Standards A collaborative robot cobot is a robot designed for direct human-robot interaction in a shared workspace. Unlike traditional industrial robots, cobots do not require safety cages in collaborative operations. ISO/TS 15066 2016 The technical specification governing cobot safety. Key concepts: Four Collaborative Modes 1. Safety-rated monitored stop — Robot stops when human enters workspace 2. Hand guiding — Human physically guides the robot 3. Speed and separation monitoring — Robot slows based on human proximity 4. Power and force limiting — Robot limits force/pressure on contact the famous "soft" cobot Biomechanical Limits ISO/TS 15066 specifies maximum allowable: - Quasi-static contact : 140 N chest , 65 N face - Transient contact : 320 N chest , 175 N face - These limits are based on pain threshold studies, not injury Major Cobot Manufacturers Brand Series Payload Range Note --- --- --- --- Universal Robots UR3e/UR5e/UR10e/UR20/UR30 3— 0 kg Market leader FANUC CRX series 5— 0 kg Drag-to-teach KUKA LBR iiwa, LBR iisy 7— 4 kg Sensitive, torque sensing every joint ABB GoFa, SWIFTI 5— 2 kg High speed in collaborative mode Techman TM5/TM7/TM12/TM14 5— 4 kg Built-in vision Omron TM series 5— 2 kg Same as Techman OEM AUBO i-series 3— 0 kg Chinese cobot JAKA Zu, Mini, All-in-one 1— 8 kg Affordable, China Doosan A, H, M series 6— 5 kg Korea Elite Robots EC series 3— 2 kg China Why Cobots Took Over - Lower integration cost : No safety fence, smaller footprint - Flexibility : Easy redeployment - ROI : Often <12 months for small businesses - Democratization : Non-experts can program them
+
+### Unitree G1 Humanoid Robot
+URL: https://robohub.ai/en/wiki/unitree-g1
+Category: robot
+
+Unitree G1 The G1 is Unitree Robotics' compact humanoid robot, released in 2024. It is the most affordable full-body humanoid robot on the market, starting from $17,990. Specifications - Height : 1.27 m Compact / 1.73 m EDU - Weight : ~35 kg - DOF : 23 Basic / 43 EDU - Battery : ~2 hours - Max speed : 7.2 km/h - Compute : Intel NUC or Jetson Orin EDU Variants 1. G1 Basic $17,990 — 23 DOF 2. G1 Standard $22,000 — more joints 3. G1 EDU $40,000+ — 43 DOF, full sensors, force control Software Stack - Unitree SDK2 C++ / Python - ROS2 Jazzy native support - Isaac Lab / MuJoCo simulation - Isaac Gym for RL training - LeRobot integration Hugging Face Strengths - Best price-to-capability ratio in humanoids - Active developer community 10k+ GitHub stars for SDK - Multiple sensor options - Robust locomotion - Long battery life relative to size Community Resources - Official: https://support.unitree.com - ROS2 driver: github.com/unitree/unitree_ros2 - Isaac Lab: github.com/isaac-sim/IsaacLab
+
+### Humanoid Robotics State of the Art 2026
+URL: https://robohub.ai/en/wiki/humanoid-robotics-state-2026
+Category: technology
+
+Humanoid Robotics: State of the Art 2026 2025-2026 has been the inflection point. Humanoids are leaving the lab. Active Companies Major Company Model Status --- --- --- Tesla Optimus Gen 2 Internal 8000+ units Figure AI Figure 02 Customer pilots BMW Agility Robotics Digit Logistics pilots Amazon, GXO Apptronik Apollo Industrial pilots Mercedes, Google 1X Technologies NEO Beta consumer $20k Unitree H1, H2, G1 For sale $5k— 30k+ Fourier GR-1, GR-2 For sale China AgiBot A2, G2, X2 For sale China UBTECH Walker S2 For sale China Booster Robotics T1, K1 Education $5k LimX Dynamics CL-1, W1 For sale China Pricing Reality Check - Low-end humanoids Booster K1, Unitree R1 : ~$5,000— 7,000 - Compact research Unitree G1, Fourier GR-2 Lite : $15,000— 30,000 - Full-size research Fourier GR-1, AgiBot A2 : $30,000— 100,000 - Enterprise RaaS : $5,000— 25,000 / robot / month What Works in 2026 — Repetitive, structured industrial tasks — Material handling in logistics — Education and research — Public demos What Doesn't Yet — General-purpose home service — Long-duration autonomous operation — Complex dexterous manipulation — All-terrain Technical Bottlenecks 1. Battery life: 2-6 hours typical, 8-10 needed for industrial shift 2. Dexterous hands: Active research, not yet production-ready 3. Reliability: 50,000+ hour MTBF needed for industrial ROI 4. Maintenance cost: 5-30— incident 5. Real-world data: Far less than internet/text data Investment - 2025 humanoid funding: $2.3B+ - 2026 Q1 funding: $1.1B - China: 智元, Fourier, Unitree, 银河通用, 星动纪元, 逐际动力 - US: Figure, Apptronik, Agility, 1X, Physical Intelligence, Skild AI
+
+### China Robotics Ecosystem in 2026
+URL: https://robohub.ai/en/wiki/china-robotics-ecosystem
+Category: standard
+
+China Robotics Ecosystem 2026 China is now the world's largest robotics market by both demand and supply. By the Numbers - Industrial robot installations : 290,000+ units in 2024 54% of global - Service robot market : $15B+ in 2025 - Humanoid funding : $3.5B+ in 2024-2025 alone - Patents filed : 60% of global robotics patents Major Chinese Humanoid Companies 智元机器— AgiBot - Founded 2023 - 远征 A2 / G2 / X2 - Strong RaaS rent-a-humanoid push 傅利— Fourier Intelligence - Founded 2015, originally rehabilitation - GR-1, GR-2 humanoids - Strong force control heritage 宇树科技 Unitree - Founded 2017 - Go2, B2 quadrupeds; G1, H1, H2 humanoids - Most affordable: $5k— 30k range 优必— UBTECH - Founded 2012, listed HKEX - Walker S2 industrial , Walker X - First to deploy in BYD factory 银河通用 Galbot - Founded 2023 - Galbot G1 - Embodied AI focus Why China Wins 1. Supply chain density : Components within 100km radius 2. Speed of iteration : 3-month design cycles 3. Manufacturing partnerships : BYD, Foxconn, CATL as first customers 4. Government support : National 14th Five-Year Plan prioritizes robotics 5. Talent : Tsinghua, BIT, Zhejiang, SJTU graduate 50,000+ robotics engineers/year 6. Cost : Salaries 1/3 to 1/2 of US
+
+### Quadruped & Bipedal Locomotion
+URL: https://robohub.ai/en/wiki/legged-robot-locomotion
+Category: technology
+
+Legged Robot Locomotion Walking is one of the hardest problems in robotics. Unlike wheeled robots, legged systems must manage: - Discrete contact points feet - Underactuation cannot directly control all DOF - Stability on uneven terrain - Energy efficiency Historical Approaches Zero Moment Point ZMP Used by Honda ASIMO, most early humanoids. Computes a point on the ground where net moment = 0. If ZMP stays inside the support polygon foot area , the robot is stable. Simple but limited to flat ground and slow walking. Whole-Body Control WBC Combines multiple objectives posture, contact, momentum into a single optimization. Used in modern humanoids Boston Dynamics Atlas, Agility Digit, AgiBot, Fourier GR-1 . Enables dynamic balance. Model Predictive Control MPC Predicts future state over a short horizon and optimizes control inputs. Widely used in quadrupeds ANYbotics, MIT Mini Cheetah . Can handle uneven terrain. The Deep Learning Revolution Reinforcement Learning - Sim-to-Real : Train in Isaac Gym / MuJoCo, transfer to real hardware - Used by Unitree, AgiBot, Fourier - Domain randomization handles the sim-to-real gap - Sample-efficient algorithms PPO, SAC train in hours on GPU Imitation Learning - Behavior cloning : Learn from teleoperated demonstrations - DAgger : Interactive corrections Diffusion Policies - New 2024-2025 for dexterous manipulation - Unitree G1 + LEAP Hand + diffusion policy = state-of-the-art Open-Source Quadrupeds - MIT Mini Cheetah — open hardware + software - Stanford Pupper / Pupper V2 — affordable, educational - Open Dynamic Robot Initiative — Solo, Thor - Unitree Go1/Go2 — closed hardware, open SDK - ANYbotics ANYmal — research platform
+
+### ROS 2 Nav2 — Autonomous Navigation Stack
+URL: https://robohub.ai/en/wiki/ros2-nav2
+Category: tutorial
+
+ROS 2 Nav2 Tutorial Nav2 is the ROS 2 navigation stack. It plans paths, controls the robot, and recovers from obstacles. Prerequisites - ROS 2 Jazzy or Kilted - A robot real or simulated - TF tree of your robot - A map created with slam_toolbox or pre-built Installation Launching with a Pre-built Map Behavior Trees Nav2 uses behavior trees for high-level decision making. The default is navigate_w_recovery.xml . Custom trees can replace any node. Costmaps - Local costmap : 3m × 3m around the robot - Global costmap : Full map Common Pitfalls 1. TF tree broken — most common cause 2. Map scale wrong — units must be meters 3. Footprint too small — robot clips obstacles 4. Inflation radius too small — robot drives too close 5. Recovery behaviors disabled — robot gets stuck forever Production Tips - Use SLAM Toolbox for live mapping - Use AMCL for localization - Tune inflation_radius for your platform - Use caution zones in dynamic environments - Test recovery behaviors explicitly
+
+### VLA — Vision-Language-Action Models
+URL: https://robohub.ai/en/wiki/vla-vision-language-action-models
+Category: technology
+
+VLA — Vision-Language-Action Models The 2024-2025 paradigm shift in robot learning. Inspired by LLMs, VLA models take camera images + language instructions and output robot actions directly. Why VLA? Traditional robot learning has two phases: 1. Perception : Object detection, pose estimation 2. Control : Pick-and-place planner VLA combines them into a single end-to-end model. Pros: - No hand-engineered features - Generalizes across tasks - Inherits LLM knowledge - Single model for many tasks Major VLA Models Google DeepMind - RT-2 2023 — first major VLA - RT-X / Open X-Embodiment 2023 — multi-embodiment - RT-H 2024 — language-augmented Physical Intelligence - π0 2024 — cross-embodiment pretraining - π0.5 2025 — VLM backbone, strong generalization NVIDIA - GR00T N1 2024 — generalist robot foundation model - GR00T N1.5 2025 — improved data scaling - GR00T N1.7 2025 — multi-embodiment Other - OpenVLA 2024 — open-source 7B - Octo 2024 — UC Berkeley - Hugging Face LeRobot — community models Architecture Pattern Failure Modes - Out-of-distribution : New objects, lighting, scenes - Long-horizon : Tasks 30 seconds - Contact-rich : Force control, manipulation in clutter - Multi-step reasoning
+
+### Robot Grippers and End-Effectors
+URL: https://robohub.ai/en/wiki/robot-graspers-end-effectors
+Category: technology
+
+Robot Grippers and End-Effectors The end-effector is the device at the end of a robotic arm that interacts with the environment. In many applications, choosing the right gripper matters more than choosing the arm. Categories Mechanical Grippers - Parallel jaw — most common, simple, 2-finger - Angular — for round objects - 3-finger centric — Schunk, OnRobot - Adaptive — uses compliance to grip irregular shapes DH-Robotics, Robotiq Vacuum / Suction - Single cup, multi-cup, bellows - Ideal for smooth, flat surfaces - Examples: Piab, Schmalz, OnRobot VGP20 Magnetic - For ferrous materials - Very fast cycle times - Limited to magnetic objects Dexterous Hands multi-finger - 5-finger anthropomorphic — Shadow Hand, SVH - 3-finger — BarretHand, LEAP Hand - Underactuated — simpler control, robust - Tendon-driven — biomimetic Dexterous Hand Projects 2025-2026 - LEAP Hand v2 — $200, 8-DOF, <2h assembly - Aero Hand Open — tendon-driven, $300 - Amazing Hand — fully integrated, $250 - ALARIS Hand — non-back-drivable, $400 - RUKA Hand — NYU, 15-DOF, $1300 - RAPID Hand — Sun Yat-sen, 20-DOF - ORCA Hand — ETH Zurich, 17-DOF - BiDexHand v4 — 16-DOF, VR teleop
+
+### Sim-to-Real Transfer for Robot Learning
+URL: https://robohub.ai/en/wiki/sim-to-real-transfer
+Category: technology
+
+Sim-to-Real Transfer The promise of robot learning: train policies in simulation, deploy on real robots. In practice, the "reality gap" is brutal. Why Simulation? - Speed : 1000x faster than real time - Safety : No robot damage - Scale : Run 1000s of parallel envs on one GPU - Cost : $0 vs. $100s of robot time Sim Platforms - Isaac Lab NVIDIA — GPU-accelerated, photorealistic, RTX rendering - MuJoCo Google DeepMind — fast physics, contact-rich - PyBullet — easy to use, good for quick experiments - Gazebo Sim Ignition — ROS-native, full sensor suite - Genesis — new 2024 , 1000x faster than Isaac Lab for some tasks The Reality Gap Policies trained in simulation often fail on real robots due to: - Dynamics mismatch : friction, mass, motor dynamics - Sensor noise : camera, LiDAR, IMU - Latency : actuator delays - Contact modeling : soft bodies, deformable Techniques Domain Randomization Randomize simulation parameters during training: - Friction, mass, motor gains - Lighting, textures - Sensor noise Domain Adaptation - CycleGAN : Translate real images to sim style - System identification : Tune sim to match real - Real2Sim2Real : Build sim from real data Success Stories - OpenAI Rubik's cube hand 2019 — domain randomization - ANYmal parkour ETH — domain adaptation - Unitree G1 walking — Isaac Lab + DR - Google RT-2 / RT-X — large-scale robot data + VLM Open Datasets - Open X-Embodiment Google, 2023-2024 — 60+ robot datasets unified - RoboNet — multi-robot manipulation - Bridge Data — language-conditioned manipulation
+
+### Universal Robots Ecosystem & UR+
+URL: https://robohub.ai/en/wiki/ur-universal-robots-ecosystem
+Category: brand
+
+Universal Robots Ecosystem Founded 2005 in Odense, Denmark. The first commercial cobot company. Now owned by Teradyne. Product Line - UR3e — 3kg payload, 500mm reach — benchtop - UR5e — 5kg payload, 850mm reach — the classic - UR10e — 12.5kg payload, 1300mm reach — heavy - UR20 — 20kg payload, 1750mm reach — first long-reach - UR30 — 30kg payload, 1300mm reach — heaviest Software PolyScope Touchscreen interface on the teach pendant. 5.x is the current version. URScript UR's scripting language Python-like . Run on the controller, real-time. RTDE Real-Time Data Exchange TCP protocol for streaming I/O. Used by 3rd party drivers. 500 Hz max frequency. UR+ Program UR+ is the app store / certification program: - Certified grippers : OnRobot, Schunk, Robotiq, DH-Robotics, Piab - Vision systems : Cognex, Keyence, Zivid, Photoneo - Software : Robotiq Wrist Camera, Vention - Force/torque : OnRobot, Robotiq ROS Driver Official ROS 2 driver: ur_robot_driver - ur_description for URDF - ur_moveit_config for MoveIt2 - ur_controllers for ros2_control Why UR Won - First-mover advantage in cobots - Open ecosystem UR+, ROS, URScript - Strong documentation - Global support network - Conservative, reliable engineering
+
+### Open-Source Robotics: A 2026 Survey
+URL: https://robohub.ai/en/wiki/open-source-robotics-survey
+Category: tutorial
+
+Open-Source Robotics 2026: A Survey The open-source robotics ecosystem has exploded. Humanoids Open Hardware Microban Rhoban / LaBRI - 30cm tall, $550-600 total - 19 Dynamixel servos, Raspberry Pi Zero 2W - 100% 3D-printable - Best for: learning, education ROBOTO_ORIGIN RoboParty / Shanghai - 4-month prototype from scratch - Taobao-procurable - ROS2 + Isaac Lab Otto DIY - 11cm biped, $50 - Arduino Nano, 4 servo motors - 2-hour build time Quadrupeds Stanford Pupper / Pupper V2 - $500-1000 BOM - MIT Cheetah-derived gait Open Dynamic Robot Initiative - Solo 12-DOF , Thor 13-DOF - Research-grade Unitree Go2 closed hardware, open SDK - $2,800 retail - Best price/perf Arms myCobot 280 Elephant Robotics - $999, Raspberry Pi 4B - 6-DOF, 250g payload - Open Python + ROS2 Realman RM75 - 7-DOF, $3,800 - ROS2 + MoveIt2 Hands Dexterous LEAP Hand v2 - 8-DOF, $200 - <2h assembly - RL-ready, MuJoCo sim Amazing Hand Pollen Robotics - 8-DOF, $250 - All-integrated Aero Hand Open - Tendon-driven, $300 - 7 motors, 16 joints ORCA Hand ETH - 17-DOF - Pop-out joints self-recovering RUKA Hand NYU - 15-DOF, $1,300 - Strong force capability RAPID Hand Sun Yat-sen - 20-DOF - Multi-modal sensing Software Stacks ROS 2 Jazzy, Kilted - The de facto standard Isaac Lab NVIDIA - GPU-accelerated RL MuJoCo Google DeepMind - Fast physics Genesis 2024 - 1000x faster than Isaac Lab for some tasks Data Open X-Embodiment - 60+ datasets unified - 2M+ trajectories LeRobot Hugging Face - Open robot learning - ALOHA, SO-100, Koch arms
+
+### Robotics Investment Landscape 2026
+URL: https://robohub.ai/en/wiki/robotics-investment-landscape-2026
+Category: standard
+
+Robotics Investment Landscape 2026 After the 2024-2025 surge, robotics funding is consolidating. 2025 Totals - Global robotics funding : $12.4B down 18% from 2024 peak - Humanoid-specific : $2.3B up 35% - Embodied AI software : $1.8B up 80% - Industrial automation : $3.2B down 25% - Service robots : $1.1B flat Top Funded Companies Humanoids, 2025-2026 1. Figure AI — $2.0B raised Series B , $40B valuation 2. Apptronik — $700M Series A 3. Physical Intelligence — $600M Series B, $5B valuation 4. Skild AI — $300M Series B 5. 1X Technologies — $200M Series B OpenAI-led 6. Agility Robotics — $150M extension 7. Sanctuary AI — $80M extension 8. Unitree — $80M private placement 9. Fourier Intelligence — $200M Series C 10. AgiBot — $300M+ state-backed Where Smart Money Goes Now 1. Software-only — 6+ month ROI vs. 5+ years for hardware 2. Components — sensors, actuators, force/torque 3. Data platforms — telemetry, training data marketplaces 4. Domain-specific — welding cobots, food service robots 5. Simulation / dev tools — Isaac Lab, MuJoCo, Genesis enablers 6. Surgical / medical — high value, regulatory moat The Maturation Phase - Acquisitions starting: bigger players buying startups - Profitable companies: Teradyne UR parent , Symbotic, AutoStore - Unprofitable: most humanoids, awaiting 2027+ revenue scale The China Factor - China robotics funding: $5.2B in 2025 - US: $4.8B, Europe: $1.5B - China has 2x more active robotics companies Predictions for 2026-2027 - M&A wave : Hardware incumbents ABB, KUKA, Yaskawa buying AI startups - First IPO : Physical Intelligence or Figure within 24 months - Funding downshift : Humanoid funding may drop 30-50% from 2025 peak - Bifurcation : Winners get all the capital; the rest pivot or fold
+
+### Chinese Cobot Makers in 2026
+URL: https://robohub.ai/en/wiki/cobots-china-2026
+Category: standard
+
+Chinese Cobot Makers 2026 China now produces more cobots than the rest of the world combined. Market Context - 2024 Chinese cobot shipments : 45,000+ units - 2025 forecast : 65,000 units - Chinese cobot makers : 30+ active - Pricing : 30-50% below UR/FANUC equivalents Major Players 节卡 JAKA Robotics - Founded 2014, Shanghai - Models: Zu 3/5/7/12/18, Mini, All-in-one - Payload range: 1-18 kg - Pricing: $1,500-15,000 - 100,000+ units deployed globally 遨博 Aubo Robotics - Founded 2014, Beijing - Models: i3, i5, i7, i10, i16, i20 - Pricing: $2,000-18,000 - Strong reputation 越疆 DOBOT / Realman - Founded 2015, Shenzhen - Models: MG400, M1 Pro, CR series - Best known for MG400 desktop, $1,500 - 100,000+ units shipped largest by volume 艾利— Elite Robots - Founded 2016, Shanghai - Models: EC series 3, 6, 12 kg - Pricing: $1,800-8,000 - Fast-growing, EU/US focus 思灵 Agile Robots - Founded 2018, Beijing - Founded by Wyatt Newman CMU - Diana 7 cobot - Premium positioning 非夕 Flexiv - Founded 2016, Shenzhen - Adaptive robots with high force control - $30k+ range - Premium positioning What Sets Chinese Cobots Apart 1. Cost : 30-50% cheaper than UR equivalents 2. Speed : Faster than UR in collaborative mode 3. Compact form factors : Desktop cobots like MG400 4. Ecosystem integration : Pre-integrated vision 5. Local support : Strong in Asia Limitations - Software ecosystem smaller than UR+ - Documentation often Chinese-only - Less mature force control than KUKA LBR - Brand recognition lower in EU/US
+
+### KUKA KR C5 Controller
+URL: https://robohub.ai/en/wiki/kuka-kr-c5
+Category: robot
+
+KUKA KR C5 Controller The KR C5 is KUKA's fifth-generation robot controller, replacing the KR C4. Released in 2022, it's the current standard for new KUKA robots. Key Improvements over KR C4 - Performance : 30% faster motion planning - Cycle time : Reduced by 15% on typical paths - Energy efficiency : 20% lower power consumption - Security : Hardware security module, secure boot - Connectivity : Native OPC UA, MQTT, gRPC - AI-ready : GPU acceleration option Compatibility - Compatible with KR AGILUS, KR IONTEC, KR QUANTEC, KR FORTEC - Forward compatible with KR C4 programs mostly - Backward compatible with KRL scripts with minor adjustments Software - KUKA.SystemSoftware 8.7 or later - KUKA.PLC for direct PLC integration - KUKA.RobotSensorInterface for force control - KUKA.ForceTorqueControl for assembly - iiQKA.OS 2 — the new unified OS - iiQWorks — engineering suite - KUKA.Connect — cloud-based analytics - ROS 2 driver — community-maintained, official option in 2024 Security Notes CVE 2025 A CVE in KSS < 8.7 allowed unauthenticated remote access. Always update to 8.7+ and enable network segmentation.
+
+### Robot Safety: Common Failures & Pitfalls
+URL: https://robohub.ai/en/wiki/robot-safety-failures-pitfalls
+Category: tutorial
+
+Robot Safety: Lessons from the Field Robots fail in interesting ways. Here are the most common pitfalls. Mechanical Failures Cable wear industrial arms J3, J4, J5 cables wear fastest. Inspect every 2000 hours. Replace at 5000 hours. Wrist damage Tool crashes deform the wrist casting. Often invisible. Run backlash test. Reducer degradation Backlash, noise, vibration. RV reducers have 20,000 hour life. Electrical Failures Encoder battery FANUC, KUKA, ABB Most controllers have absolute encoder batteries. Replace every 3 years proactively. Cost: $50. Cost of failure: $5,000+. Teach pendant cable Most damaged cable. Strain relief and routing matter. Software Failures Path errors - Singularity approach 6-DOF arms — joint speeds can spike to infinity - Out-of-reach destinations — silent error in many controllers - Wrong UFRAME / UTOOL — robot moves to wrong location Emergency stop recovery Some controllers drop into "manual recovery" mode after E-stop. Human Factors Complacency After a robot runs for 6 months, operators stop seeing it as dangerous. They reach into the workspace during operation. Lock-out tag-out discipline is essential. Bypass Operators bypass safety interlocks to speed up. Don't enable this. Inadequate training Most robot accidents involve untrained or partially trained operators. Cybersecurity Network exposure Many industrial robots are now network-connected. Default passwords. Unpatched CVEs. Segmentation Never put robots on the same network as corporate IT. The 80/20 Rule 80% of failures come from: 1. Operator error 40% 2. Mechanical wear 25% 3. Electrical issues 15%
+
+
+## Q&A (15 threads)
+
+### How do I control Unitree G1 with ROS2 Jazzy?
+URL: https://robohub.ai/en/qa/0stSKfi1CnRnQQqIxN02N
+Tags: ["unitree","g1","ros2","humanoid","sdk"]
+Votes: 42 | Answers: 2
+
+I just got a Unitree G1 EDU and I'm trying to set up ROS2 control. I've installed Unitree SDK2 and the ros2 driver, but I'm getting DDS domain mismatches.  Specifically:
+- Unitree SDK uses Cyclone DDS by default with domain 0
+- I want to use Fast DDS for ROS2
+- The robot publishes joint states on a different topic than the ros2_control expects
+
+What's the recommended setup for ROS2 Jazzy + G1? Has anyone gotten ros2_control working with the actual joints?
+
+
+**Answer (ACCEPTED)** by Marco (Italian Maker) — 28 votes:
+For Unitree G1 + ROS2 Jazzy, the standard setup is:
+
+```bash
+# 1. Use Cyclone DDS for both Unitree SDK and ROS2
+export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+export CYCLONEDDS_URI=file:///etc/cyclonedds.xml
+
+# 2. Configure cyclonedds.xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<CycloneDDS>
+  <Domain id="0">
+    <General>
+      <Interfaces>
+        <NetworkInterface autodetermine="true" priority="default" />
+      </Interfaces>
+    </General>
+  </Domain>
+</CycloneDDS>
+
+# 3. Use the ros2_control config from unitree_ros2 repo
+ros2 launch unitree_ros2 g1_ros2_control.launch.py
+```
+
+The key issue is the joint name mapping. Unitree's G1 has these joints:
+- left_hip_pitch_joint, left_hip_roll_joint, left_hip_yaw_joint
+- left_knee_joint, left_ankle_pitch_joint, left_ankle_roll_joint
+- right_hip_pitch_joint (mirror)
+- waist_yaw_joint, waist_roll_joint, waist_pitch_joint
+- left_shoulder_pitch_joint, left_shoulder_roll_joint, left_shoulder_yaw_joint
+- left_elbow_joint
+- left_wrist_roll_joint, left_wrist_pitch_joint, left_wrist_yaw_joint
+- (mirror for right arm)
+
+Make sure your URDF uses these exact names.
+
+
+**Answer** by Marco (Italian Maker) — 14 votes:
+I also struggled with this. The community-maintained fork at `github.com/unitree/unitree_ros2` (master branch) has the most up-to-date config. The Jazzy branch is recommended.
+
+Also, the launch file differs between G1 variants:
+- G1 Basic: g1_basic_ros2_control.launch.py
+- G1 Standard: g1_standard_ros2_control.launch.py
+- G1 EDU: g1_edu_ros2_control.launch.py
+
+The wrist joint names changed between G1 firmware versions. If your SDK is 2.1+ but the launch expects 1.x, you'll see "joint not found" errors.
+
+
+
+### Best 6-DOF cobot for under $25k with ROS2 support?
+URL: https://robohub.ai/en/qa/VemqfZXNe6xmxjE7qguuJ
+Tags: ["cobot","ros2","recommendation","budget"]
+Votes: 38 | Answers: 3
+
+I'm a small automation shop looking for a 6-DOF cobot with:
+- 5+ kg payload
+- 800+ mm reach
+- Native ROS2 support (Jazzy)
+- Force/torque sensing
+- Under $25,000
+
+Considered UR5e, FANUC CRX-10iA, JAKA Zu 7, Realman RM75, AUBO i5, Techman TM5-700. What would you recommend for a 5-year ROI calculation?
+
+
+**Answer (ACCEPTED)** by Eric Hobbyist — 22 votes:
+For your requirements (5+ kg, 800+ mm reach, ROS2 native, F/T, <$25k):
+
+**Realman RM75** ($3,800) �?7-DOF, 5kg, 610mm reach, ROS2 + MoveIt2 native. But 610mm reach is less than 800mm.
+
+**JAKA Zu 7** ($5,000-7,000) �?Solid industrial choice, 7kg, 800mm, ROS2. F/T is add-on ($2,000-3,000). Total $7-10k.
+
+**AUBO i5** ($7,000) �?5kg, 880mm, ROS2. F/T optional.
+
+**Techman TM5-700** ($22k) �?6kg/700mm, BUILT-IN vision (worth $5k alone), TMflow beginner-friendly.
+
+**My recommendation**: For ROS2 + ecosystem priority, go **JAKA Zu 7** with add-on F/T ($9k). If you need mature ecosystem for production, save up for **UR5e** ($35k). If you want learning platform, **Realman RM75** is unbeatable value.
+
+For 5-year ROI, factor in: Initial cost, Integration time, Maintenance ($500-2000/year), Programming cost, Downtime cost.
+
+
+**Answer** by Bob (KUKA Expert) — 8 votes:
+I'd add another option: **DOBOT MG400** ($1,500) for benchtop assembly. 750g payload, 440mm reach, ROS2 supported. Way under your 5kg spec but for small parts it's perfect.
+
+Also consider **Hanwha Cobot** (HC series) �?Korean, similar to TM5, $15-20k range, ROS2 support.
+
+For your spec, **Techman TM5-700** is the sweet spot. Built-in vision alone saves $5-10k in integration.
+
+
+**Answer** by Priya (RoboShop India) — 5 votes:
+Be careful about "native ROS2 support". Some Chinese cobots say "ROS2 compatible" but it's via a community wrapper, not official. Check:
+- Is there an official GitHub repo from the manufacturer?
+- How active is the repo?
+- Are ROS2 binaries available via apt?
+
+JAKA has the best ROS2 story in the Chinese cobot space. Realman is also good. AUBO's ROS2 is OK.
+
+
+
+### KUKA KR 16 R1610 E-stop recovery procedure?
+URL: https://robohub.ai/en/qa/La39vze8mAXh6myFolg5f
+Tags: ["kuka","krc4","e-stop","industrial"]
+Votes: 27 | Answers: 1
+
+After an external E-stop, my KUKA KR 16 R1610 is stuck in "Operator Safety Open" mode. I can jog in T1 but cannot start a program.  The teach pendant shows:
+- $OV_PRO = 10% (overridden to 10%)
+- Operator Safety = OPEN
+- Drives = OFF (cannot enable)
+
+I've tried acknowledge E-stop, reset Operator Safety, power cycle. Nothing works. The manual is unhelpful. What am I missing?
+
+
+
+### Sim-to-Real gap for quadruped locomotion — best practices?
+URL: https://robohub.ai/en/qa/EqsLlpXSqoFPicEui7K2R
+Tags: ["sim2real","isaac-lab","quadruped","rl","locomotion"]
+Votes: 51 | Answers: 2
+
+Training a quadruped (custom 12-DOF design) in Isaac Lab with PPO. Sim works great, but real robot falls over after 5-10 steps.  Domain randomization: Friction 0.5-1.2, Mass ±20%, Motor gains ±30%, Joint damping ±50%, Actuator latency 0-20ms, IMU noise realistic.
+
+Real robot has the same URDF and motor specs. But performance gap is huge. Anyone solved this? Should I: System ID more carefully, adversarial DR, collect real-world data, or use a different algorithm?
+
+
+**Answer (ACCEPTED)** by Wang Peng (Fourier) — 35 votes:
+Your domain randomization looks good but you're missing critical things. Common sim2real gaps:
+
+1. **Motor dynamics** �?Real motors have back-EMF, current limits, thermal effects. Add a motor model:
+   - Latency: 5-50ms (uniform)
+   - Torque slew rate: max delta per timestep
+   - Current limit: max achievable torque
+
+2. **Joint friction** �?Stiction + Coulomb + viscous.
+3. **IMU bias and drift** �?IMUs have time-varying bias.
+4. **Foot contact dynamics** �?Real feet deform.
+5. **System ID first** �?Get sim parameters from real-world experiments.
+
+**My suggestion**: Use Isaac Lab's built-in domain randomization with the `add_perturbation` actuator model. Add a small amount of real-world data (50-100 trajectories) to fine-tune via behavior cloning.
+
+
+**Answer** by Eric Hobbyist — 12 votes:
+Alternative: try **adversarial domain randomization**. Train a "worst-case" adversary that picks the hardest sim parameters. This is more sample-efficient than uniform random.
+
+Also, **mass distribution matters more than total mass**. Make sure your URDF mass distribution matches the real robot precisely.
+
+
+
+### URDF vs MJCF — which to use for new humanoid?
+URL: https://robohub.ai/en/qa/qxV8ne625Y7o-ICr9KrIA
+Tags: ["urdf","mjcf","mujoco","isaac-lab","humanoid"]
+Votes: 35 | Answers: 2
+
+I'm building a custom humanoid (similar to Unitree G1) and need to choose between URDF (for ROS/Gazebo) and MJCF (for MuJoCo/Isaac Lab).
+
+URDF pros: ROS native, ros2_control, MoveIt2, more existing tools, standard in academic.
+MJCF pros: Faster simulation, better contact modeling, native to MuJoCo/Isaac.
+
+Is there a way to use both? I'm planning Isaac Lab for RL training and need the sim to deploy policies on real robot (ROS2 control).
+
+
+**Answer (ACCEPTED)** by Marco (Italian Maker) — 28 votes:
+Use both. The standard approach in 2026:
+
+1. Author in **URDF** (industry standard, ROS native)
+2. Convert URDF �?MJCF for MuJoCo using `urdf2mjcf` or Isaac Lab's importer
+3. Author MuJoCo-specific details (tendon routing, equality constraints) directly in MJCF
+4. For RL training, use the MJCF version in Isaac Lab
+5. For ROS deployment, use the URDF
+
+**Caveats**:
+- Inertial parameters are slightly different
+- Contact properties need to be re-tuned in MJCF
+- Tendons can't be represented in URDF
+
+For your humanoid RL training:
+- Author in URDF
+- Train in Isaac Lab
+- Deploy via ROS2 ros2_control
+
+Don't get stuck on the format choice �?the math is the same.
+
+
+
+### How to integrate LEAP Hand with ROS2 + MoveIt2?
+URL: https://robohub.ai/en/qa/_A0zfDaBCw_ZQm3CzMiZv
+Tags: ["leap-hand","moveit","ros2","dexterous","manipulation"]
+Votes: 22 | Answers: 1
+
+I have a LEAP Hand v2 (8-DOF) and want to control it with MoveIt2 in ROS2 Jazzy. The URDF is published, but MoveIt Setup Assistant doesn't quite work with the leap_hand repo.
+
+Issues:
+1. Self-collision: thumb vs palm, fingers hitting each other
+2. Planning group: how to structure 8 joints?
+3. Gripper action interface: how to send "grasp" commands?
+
+
+
+### Force-controlled assembly with Universal Robots UR5e + Robotiq FT-300
+URL: https://robohub.ai/en/qa/61ld5TlFWBMbbYpxv_s-H
+Tags: ["ur","force-control","assembly","robotiq","impedance"]
+Votes: 31 | Answers: 2
+
+Using UR5e + Robotiq FT-300 for force-controlled peg-in-hole. The force values are noisy (15-20 N peak-to-peak) and the robot oscillates.
+
+Setup: Force mode with force_mode() URScript, Stiffness 500 N/m, Damping 50 Ns/m, Force threshold 5N, Speed 10 mm/s.
+
+The 15-20 N noise is from the sensor. How do I filter? Also, when contact happens, the robot "fights" the constraint. What's the right impedance tuning?
+
+
+
+### Boston Dynamics Spot vs Unitree Go2 Pro for university research?
+URL: https://robohub.ai/en/qa/-myLJjuHl_nSHThz7Cfhw
+Tags: ["spot","go2","quadruped","research"]
+Votes: 44 | Answers: 3
+
+University research lab budget: ~$200k for a quadruped platform.
+
+Options: Spot Explorer $150k, Unitree Go2 Pro $2,800, ANYbotics ANYmal C $200k+, MIT Mini Cheetah custom, Stanford Pupper $1k.
+
+For research on multi-agent coordination, outdoor navigation, long-duration autonomy, sensor integration.
+
+The cost difference is 50x. Is Spot worth the premium? Or do we get 4-5 Unitree Go2s for the same money?
+
+
+**Answer (ACCEPTED)** by Marco (Italian Maker) — 31 votes:
+For university research on multi-agent coordination, **4-5 Unitree Go2** is the right call.
+
+Spot strengths: Mature SDK, 14kg payload, reliable, 2-hour battery with hot-swap, trustworthy.
+Spot weaknesses: Limited customization (closed controller), $150k is a lot, repairs require BD, cannot modify locomotion.
+
+Unitree Go2 strengths: $2,800 each, full SDK access, open for custom algorithms, 4kg payload, 4-hour battery, active community.
+
+**For multi-agent research**, Go2 wins. You need multiple robots. A single $150k Spot is fundamentally limiting for swarm research.
+
+Compromise: **1 Spot for high-stakes demos + 4-6 Go2s for actual research**. Best of both worlds.
+
+
+**Answer** by Marco (Italian Maker) — 12 votes:
+Strongly agree with getting multiple Go2s. For outdoor research specifically, Go2's IP rating is IP54, Spot is IP54 too. Both can't handle heavy rain.
+
+If you do go with Go2, get the **Go2 Pro with LiDAR** ($4,800). The 3D LiDAR makes SLAM dramatically easier than the 2D version.
+
+Also consider **ANYbotics ANYmal C** for outdoor. It's IP67, can swim, climb stairs, etc. $200k+ but Swiss engineering.
+
+
+
+### Isaac Lab vs MuJoCo vs Genesis for humanoid RL training?
+URL: https://robohub.ai/en/qa/MAF41Iu0zWqLcR-cDRH90
+Tags: ["isaac-lab","mujoco","genesis","rl","benchmark","humanoid"]
+Votes: 39 | Answers: 2
+
+Training a humanoid locomotion policy. Have tried:
+- Isaac Lab: Best GPU perf (RTX 4090, ~50k envs)
+- MuJoCo: Fast, contact-rich, no GPU acceleration on same scale
+- Genesis (new, 2024): Claims 100x faster than Isaac, but immature
+
+Performance from my benchmarks:
+- Isaac Lab: 30,000 steps/sec on RTX 4090
+- MuJoCo: 8,000 steps/sec CPU
+- Genesis: 80,000+ steps/sec
+
+For training a locomotion policy, should I switch to Genesis?
+
+
+
+### AGV vs AMR — which to deploy in warehouse picking?
+URL: https://robohub.ai/en/qa/7tXRPnFDz7ajt6ZOHP2Fm
+Tags: ["agv","amr","warehouse","logistics"]
+Votes: 28 | Answers: 2
+
+Warehouse: 50,000 sq ft, 800 SKUs, e-commerce fulfillment. Need to deploy mobile robots for picking assistance.
+
+AGV: Fixed path via magnetic tape/QR. $15k/unit. Predictable but inflexible.
+AMR: SLAM-based, $30-80k/unit. Flexible but complex.
+
+Vendors: Geek+, Quicktron, Hai Robotics, Locus Robotics, 6 River Systems, Fetch Robotics.
+
+For 24/7 operation, 3-5 year ROI, what should we pick?
+
+
+
+### Best way to add force/torque control to a hobby servo arm?
+URL: https://robohub.ai/en/qa/NgMuVgqbonoTZnJZ6G-eg
+Tags: ["force-control","hobby","servo","compliance","tactile"]
+Votes: 19 | Answers: 1
+
+I have a 6-DOF arm built from Feetech STS3215 servos. The arm has no force feedback at the joint level.
+
+I want to add force/torque control for compliant behavior. Options:
+1. Add current sensing (INA219 + shunt) per joint
+2. Add F/T sensor at the wrist
+3. Add tactile sensors on the gripper
+
+For a learning platform, what's the best approach?
+
+
+
+### DDS domain for multi-robot system — best practice?
+URL: https://robohub.ai/en/qa/lk9cdesjYCHyVmbahXBXb
+Tags: ["dds","multi-robot","ros2","architecture","fleet"]
+Votes: 25 | Answers: 1
+
+Running 10 robots in a warehouse, all on same physical network. Need to ensure:
+1. Robots don't see each other's topics
+2. Fleet manager sees all
+3. Debugging is possible
+
+Current setup: each robot on different domain. But cross-domain DDS is awkward.
+
+Should I use: Different domains (current), Different DDS implementations per robot, Topic namespacing, ROS_DOMAIN_ID per robot?
+
+
+
+### ROS 2 on Windows — production viable in 2026?
+URL: https://robohub.ai/en/qa/k6KRd5wb_AYD9kOWU_Nom
+Tags: ["ros2","windows","production","dds","cybersecurity"]
+Votes: 18 | Answers: 1
+
+Evaluating ROS 2 Jazzy on Windows 11 for a customer-facing product. Need long-term support, reliable DDS, real-time, industrial cybersecurity. Production readiness?
+
+
+
+### Fourier GR-1 vs Unitree G1 for embodied AI research?
+URL: https://robohub.ai/en/qa/1Kxbdpn9A7B9LiVhqCk14
+Tags: ["fourier","unitree","g1","humanoid","embodied-ai","research"]
+Votes: 33 | Answers: 2
+
+Embodied AI lab, budget ~$100k for a humanoid platform.
+
+Options: Fourier GR-1 $50k, Unitree G1 EDU $40k, Fourier GR-2 $80k, AgiBot A2 $60k, Apptronik Apollo (not for sale yet).
+
+For research on whole-body manipulation, dexterous hand skills, long-horizon tasks, multi-modal LLMs + robots.
+
+Which is best?
+
+
+**Answer (ACCEPTED)** by Alice (Admin) — 22 votes:
+For embodied AI research, **Unitree G1 EDU** is the pragmatic choice:
+
+Fourier GR-1 strengths: 44 DOF with excellent force control, healthcare/rehab origin �?mature compliance, comprehensive SDK.
+Unitree G1 EDU strengths: $40k vs $50k, 10x larger developer community, 100+ research papers in 2025, Hugging Face LeRobot integration, force sensors on every joint, multiple simulatable models.
+
+For research on whole-body manipulation: Fourier GR-1 has better arms and hands, but the SDK is less mature.
+
+For research on multi-modal LLMs + robots: Unitree wins by a wide margin. The community has built VLA integrations.
+
+**My pick: Unitree G1 EDU**. Save the $10k, invest in compute for training.
+
+
+
+### Tendon-driven vs quasi-direct-drive (QDD) for robot joints?
+URL: https://robohub.ai/en/qa/H52ZmHFlnKi5Pg7T6Ckrf
+Tags: ["qdd","tendon","joint","design","actuator"]
+Votes: 26 | Answers: 1
+
+Designing a custom arm. Two options for joint actuation:
+
+Tendon-driven: Like LEAP Hand, RUKA. Decoupled motor and joint, higher compliance. But: cable stretch, friction, harder to control. Good for hand-like kinematics.
+
+Quasi-Direct-Drive (QDD): Like Unitree, MIT Mini Cheetah. Motor + reducer + encoder in one unit, low gear ratio. High torque, low friction. Good for dynamic locomotion.
+
+For a 7-DOF arm that needs to be BOTH precise AND dynamic, which?
+
+
+
+
+## Open-source projects (12)
+
+### Microban — Open-Source 3D-Printable Humanoid
+URL: https://robohub.ai/en/projects/microban
+GitHub: https://github.com/Rhoban/microban | License: MIT | Stars: 2400
+
+Microban is a ~30cm tall open-source humanoid robot created by Marc Duclusaud as a member of the Rhoban team at LaBRI, University of Bordeaux.
+
+**Core Philosophy**: Accessibility. Total cost $550-600, all components 3D-printable, detailed assembly instructions.
+
+**Features**:
+- 100% Open-Design: Mechanics, 3D models, documentation all free
+- DIY & Maker Friendly: Guided assembly, fully 3D-printable, cheap components
+- Compact: 30cm tall, USB-C rechargeable
+- 19 DOF: Wide range of motion
+- Self-collision-aware design with integrated stops
+- Clean cable routing for servo motors
+
+**Components**: ~30 3D-printed parts (PLA), 19x Dynamixel XL330-M288-T servos, Raspberry Pi Zero 2W, Pollen RPI Robot Hat, 2x 18650 Li-ion batteries, USB-C charger, BMS, ~200 plastic screws, Steel & POM shims.
+
+**Use Cases**: Learning robotics fundamentals, programming education, experimentation with motion control, walking gait research.
+
+### ROBOTO_ORIGIN — DIY Humanoid from Shanghai
+URL: https://robohub.ai/en/projects/roboto-origin
+GitHub: https://github.com/Roboparty/roboto_origin | License: Apache-2.0 | Stars: 1850
+
+ROBOTO_ORIGIN is a fully open-source DIY humanoid robot by RoboParty (Shanghai RoboParty Technology Co., Ltd.), founded in February 2025.
+
+Started developing humanoids in April 2025 and completed the prototype in just four months. The entire R&D process — structure, electronics, training, deployment — is open-sourced.
+
+**Modules**:
+- rpo_hardware — mechanical structure, CAD, PCB, BOM
+- roboparty_deploy — ROS2 deployment framework
+- roboparty_train — RL algorithms, Isaac Lab training, Sim2Sim
+- rpo_description — URDF/MJCF models
+- roboparty_firmware — embedded software, USB2CAN
+- rpo_appearance — exterior shell (static display)
+- roboparty_navigation — nav and localization
+- roboparty_xr_teleop — XR teleoperation
+
+Built with: Taobao-procurable parts, Jialichuang prototyping, ROS2 deployment, Isaac Lab training, MuJoCo Sim2Sim transfer.
+
+Community: QQ Group 546376843.
+
+### LEAP Hand v2 — Low-Cost Dexterous Hand
+URL: https://robohub.ai/en/projects/leap-hand-v2
+GitHub: https://github.com/leap-hand/LEAP_Hand | License: MIT | Stars: 1200
+
+LEAP Hand v2 is a low-cost, easy-to-assemble, high-performance open-source dexterous hand by Kenneth Shaw and Deepak Pathak (CMU).
+
+**Key Features**:
+- $200 total BOM
+- 8 degrees of freedom
+- <2 hours assembly
+- High dexterity
+- Vision Pro / MANO teleop mapping
+- URDF provided
+- Multiple simulation examples
+
+**Use Cases**: Robot learning research, imitation learning, sim2real, teleoperation.
+
+**Software Tools**: Human video retargeting, Vision Pro / MANO mapping, Manus Glove teleoperation, ROS2 integration, imitation learning pipeline.
+
+### Otto DIY — Build Your Own Robot in 2 Hours
+URL: https://robohub.ai/en/projects/otto-diy
+GitHub: https://github.com/OttoDIY/Otto | License: CC-BY-SA-4.0 | Stars: 980
+
+Otto DIY is an open-source interactive robot that anyone can build in as little as 2 hours.
+
+**Features**:
+- Walks, dances, makes sounds, avoids obstacles
+- Completely open source
+- Arduino compatible
+- 3D printable
+- No soldering required (kits available)
+- 11cm x 7cm x 12cm assembled
+
+**Components**: Arduino Nano, 4x SG90 micro servos, Buzzer, HC-SR04 ultrasonic sensor, Optional Bluetooth.
+
+**Programming**: Arduino IDE, mBlock (Scratch-based), Arduino Blocks, Kittenblock.
+
+**Social Mission**: Create an inclusive environment for all kids. STEAM education. Maker Faire community.
+
+### robolaunch — Cloud Robotics Platform
+URL: https://robohub.ai/en/projects/robolaunch
+GitHub: https://github.com/robolaunch/robolaunch | License: Apache-2.0 | Stars: 420
+
+robolaunch is an open-source cloud robotics platform that helps you develop, deploy, and manage ROS/2 robots easily.
+
+**Core Features**:
+- Eliminates local dev environment setup
+- Cost-efficient: No local hardware needed for development
+- Sim-to-Real: Deploy sim-developed apps to real robots
+- Visualization: Monitor/manage robots in real time
+- Flexibility: Use entire platform or pick components
+
+**Architecture**: Kubernetes-based, Multi-cluster orchestration, Built-in VPN, Hardware acceleration, Robot-as-a-Service, On-the-fly development, Easy over-the-air updates, Robot Templates, Extended Kubernetes API.
+
+### Transitive — Full-Stack Robotics Framework
+URL: https://robohub.ai/en/projects/transitive
+GitHub: https://github.com/transitiverobotics/transitive | License: Apache-2.0 | Stars: 580
+
+Transitive is a full-stack framework for robotics. ROS-native but works without.
+
+**Key Features**:
+- Live data sync between robot, cloud, and UI (MQTTSync)
+- Transparent data sharing without APIs
+- Reactive UI that updates when robot state changes
+- Full-stack package management ("capabilities")
+- OTA updates with cross-device version dependencies
+- Sandboxing of capabilities on robot and cloud
+- Web Components for UI (embeddable in React, Angular, etc.)
+- Auth for robots, web users, and 3rd-party apps
+
+Transitive solves the "ROS is great but how do I build a UI for it" problem with a clean Web Components architecture.
+
+### OpenAMR — Open-Source Mobile Robot for SMEs
+URL: https://robohub.ai/en/projects/openamr
+GitHub: https://github.com/openAMRobot/OpenAMR | License: MIT | Stars: 310
+
+OpenAMR is an open-source DIY project to build a cost-effective autonomous mobile robot for SME intralogistics.
+
+**Specifications**:
+- 60kg weight
+- 600x800mm footprint
+- 150kg load capacity
+- 1.5-2.0 m/s speed (unloaded)
+- 24/48V battery, 8-hour life
+- Wi-Fi 2.4/5 GHz
+- LIDAR + SLAM
+- Differential drive
+- ±20mm positioning accuracy
+
+**Software**: Linorobot, OpenRMF, ROS-based.
+
+**Hardware**: Raspberry Pi 5, LIDAR, BLDC motors + drivers, Wireless charging, Safety sensors, Camera.
+
+### URFMP — Universal Robot Fleet Management Platform
+URL: https://robohub.ai/en/projects/urfmp
+GitHub: https://github.com/djmorgan26/urfmp | License: MIT | Stars: 220
+
+URFMP is a developer-first platform for monitoring and managing robot fleets across any vendor, any industry.
+
+**Stack**: TypeScript monorepo, React + Vite dashboard, Express API gateway (JWT auth), PostgreSQL + TimescaleDB telemetry, Redis + RabbitMQ, Python ML service, Vendor adapters (UR, ABB, FANUC), TypeScript + Python SDKs.
+
+**Features**:
+- Real-time robot monitoring
+- Job creation and tracking
+- Error monitoring and analytics
+- Battery / status tracking
+- Interactive map view
+- Subscription tiers (Basic/Pro/Enterprise)
+- Organization-based access control
+- WebSocket real-time updates
+
+The pitch: "Stripe of Robotics" — like Stripe unified payments, URFMP unifies robot fleet management.
+
+### Aero Hand Open — Tendon-Driven Dexterous Hand
+URL: https://robohub.ai/en/projects/aero-hand-open
+GitHub: https://github.com/TetherIA/aero-hand-open | License: MIT | Stars: 480
+
+Aero Hand Open by TetherIA is a tendon-driven open-source dexterous hand.
+
+**Key Features**:
+- Tendon-driven architecture
+- 7 motors driving 16 joints
+- 3 active DOF on thumb
+- Total weight < 400g
+- 3D-printable
+- ~$300 BOM
+- 1M+ cycle reliability test
+- MuJoCo actuation-level sim2real demo
+
+**Capabilities**: Pick up phone, grasp M5 screws, pull drill trigger, open can, manipulation tasks, RL research, imitation learning, embodied AI.
+
+### RUKA Hand — NYU Open-Source 15-DOF Hand
+URL: https://robohub.ai/en/projects/ruka-hand
+GitHub: https://github.com/nyu-robotics-hand/ruka-hand | License: MIT | Stars: 720
+
+RUKA Hand is a 15-DOF open-source tendon-driven robotic hand from NYU.
+
+**Specs**:
+- 5 fingers, 15 DOF
+- 11 motors total
+- 3D-printed (PLA)
+- Tendon-driven with 3D-printed TPU pads
+- Spring-loaded passive extension
+- Dynamixel XM430 (thumb) + XL330 (other fingers)
+- Total cost: ~$1,300
+
+**Performance**:
+- 29/33 Grasp Taxonomy grasps
+- 2.74N fingertip pinch force
+- 6kg max grasp load
+- 16.15N proximal MCP load
+- 33.02N distal PIP/DIP load
+
+**Software**: Data-driven hand pose control, teleoperation + imitation learning, simple control (no tactile, no tensioner), ROS2 compatible.
+
+### ORCA Hand — ETH Zurich 17-DOF Hand
+URL: https://robohub.ai/en/projects/orca-hand
+GitHub: https://github.com/orcahand/orca-hand | License: MIT | Stars: 950
+
+ORCA Hand (Open-source, Reliable, Cost-effective, Anthropomorphic) is a 17-DOF tendon-driven hand from ETH Zurich.
+
+**Innovations**:
+- Pop-out joints: Self-recovering under overload (no damage on impact)
+- Auto-tension system: Maintains tendon tension automatically
+- Auto-calibration: Zero-setup required
+- Tendon routing: Optimized for low friction
+- Tactile sensors: Integrated on fingertips
+
+**Specs**:
+- 17 DOF
+- Tendon-driven
+- 8-hour assembly
+- Material cost < 2000 CHF
+- 10,000+ cycles without failure
+
+**Software**: Teleoperation ready, imitation learning, zero-shot sim-to-real RL, ROS2 integration.
+
+**Performance**:
+- Teleop: 6+ hours continuous
+- Imitation learning: 50+ tasks
+- Sim2real: zero-shot
+- Force control: stable under load
+
+The most reliable open-source dexterous hand.
+
+### Robot Market — Open Source E-Commerce Reference
+URL: https://robohub.ai/en/projects/robot-market
+GitHub: https://github.com/nagac121/robot-market | License: MIT | Stars: 18
+
+Open-source reference implementation of a robot marketplace e-commerce site.
+
+**Stack**: React + Redux Toolkit, RTK Query, React Router, Tailwind CSS, React Toastify, Express backend.
+
+**Features**: Product grid, add to cart, cart on right side, filter by material, 5 unique robot types max, total amount + total price, Thai Baht formatting, DD-MM-YYYY date format.
+
+**Use Cases**: Reference for new marketplaces, learning React + Redux, e-commerce template, stock management.
+
+
+## Brands (24)
+
+### KUKA (Germany)
+German industrial robot leader. KR series & LBR iiwa cobot. — 1 products listed.
+
+### ABB (Switzerland)
+Swiss-Swedish multinational. IRB series & GoFa cobots. — 2 products listed.
+
+### FANUC (Japan)
+Japanese industrial robot giant. CRX cobot series. — 2 products listed.
+
+### Yaskawa (Japan)
+Motoman industrial & HC cobot series. — 1 products listed.
+
+### Universal Robots (Denmark)
+Cobot pioneer. UR3e / UR5e / UR10e / UR20 / UR30. — 1 products listed.
+
+### Unitree Robotics (China)
+Quadruped & humanoid leader. Go2 / B2 / G1 / H1 / H2. — 3 products listed.
+
+### Fourier Intelligence (China)
+GR-1 / GR-2 humanoid, rehabilitation robotics. — 1 products listed.
+
+### AgiBot (China)
+智元机器—  远征 A2 / 灵犀 X2 / Genie. — 1 products listed.
+
+### Agility Robotics (USA)
+Digit humanoid for logistics. — 0 products listed.
+
+### Apptronik (USA)
+Apollo humanoid for industry. — 0 products listed.
+
+### Figure AI (USA)
+Figure 01 / 02 humanoid. — 0 products listed.
+
+### Boston Dynamics (USA)
+Spot quadruped, Atlas humanoid. — 1 products listed.
+
+### UBTECH (China)
+Walker humanoid, education robots. — 1 products listed.
+
+### Pudu Robotics (China)
+BellaBot / KettyBot / FlashBot service robots. — 1 products listed.
+
+### Elephant Robotics (China)
+myCobot / myArm / Mercury arms. — 1 products listed.
+
+### Realman (China)
+越疆. Dobot arms. — 1 products listed.
+
+### Techman Robot (Taiwan)
+TM cobot series. — 1 products listed.
+
+### Omron (Japan)
+TM collaborative robots. — 1 products listed.
+
+### DJI (China)
+Drone leader. Agras / Mavic / Matrice. — 2 products listed.
+
+### Rokae (China)
+Industrial & collaborative robots. — 0 products listed.
+
+### JAKA Robotics (China)
+节卡. Mini & Zu cobots. — 0 products listed.
+
+### Aubo Robotics (China)
+遨博. i-series cobots. — 0 products listed.
+
+### Estun (China)
+Industrial robots & motion control. — 0 products listed.
+
+### InMoov (France)
+Open-source 3D-printable humanoid. — 0 products listed.
+
+
+## Community discussions (10)
+
+### What humanoid platform would you buy today if you had $50k?
+URL: https://robohub.ai/en/community#sBySVyb7Siz4CeEbYh4ZY
+Category: general | 23 replies | 67 votes
+
+Poll: between Unitree G1 EDU ($40k), Fourier GR-1 ($50k), AgiBot A2 ($60k but negotiable), and Booster T1 ($5k but smaller). For a research lab on embodied AI.
+
+### Showcase: My DIY Otto + face-tracking
+URL: https://robohub.ai/en/community#L4kMZmtwSSnO7MR8MJ32-
+Category: showcase | 18 replies | 142 votes
+
+Built an Otto DIY and added a camera + simple face tracking. The little dude follows me around the room. Code + STL in comments.
+
+### Help: Gazebo Sim crashes on Apple Silicon
+URL: https://robohub.ai/en/community#3iKXD5_1jeSoW8jlKAv96
+Category: help | 8 replies | 12 votes
+
+Gazebo Sim (formerly Ignition Garden) crashes immediately on M3 Pro. Anyone got it working? Tried both brew and docker.
+
+### News: Universal Robots launches UR30 in China
+URL: https://robohub.ai/en/community#ZOMEs5P1pfqmI4GTx5amA
+Category: news | 12 replies | 34 votes
+
+UR just announced UR30 availability in China at a discounted price. First time UR has offered regional pricing. This will pressure JAKA and AUBO.
+
+### Hiring: Senior Robotics Engineer (Boston)
+URL: https://robohub.ai/en/community#YI5D5qnVgrPRbaUsorEFz
+Category: jobs | 4 replies | 8 votes
+
+Series B embodied AI startup in Boston hiring senior robotics engineers. Experience with ROS2, real robots, and ideally VLAs. $180-280k + equity.
+
+### Best 3D printer for robotics parts in 2026?
+URL: https://robohub.ai/en/community#JknwiRv9Az5uexNoh9did
+Category: general | 31 replies | 45 votes
+
+Looking for a printer that can do TPU + PLA + PETG for robotics parts. Currently considering Bambu X1C, Prusa MK4, and Voron 2.4.
+
+### Showcase: 6-DOF arm built from $200 of Feetech servos
+URL: https://robohub.ai/en/community#-I6imcXGkOsd2b5yXLyzX
+Category: showcase | 14 replies | 89 votes
+
+Full BOM, wiring diagram, ROS2 driver. Total cost: $200, accuracy ±2mm. Not bad for a hobby arm! GitHub link in comments.
+
+### ROS 2 Kilted Kaiju release notes — discussion
+URL: https://robohub.ai/en/community#8cSKR4oJgnaVOoh1nj8Jz
+Category: general | 19 replies | 28 votes
+
+Kilted just dropped. What's new? Any breaking changes from Jazzy? My main concern is the ros2_control API.
+
+### Hiring: Perception Engineer (Shenzhen)
+URL: https://robohub.ai/en/community#RYlew4Mw92CKXzqJjaIZp
+Category: jobs | 6 replies | 15 votes
+
+Humanoid robotics company in Shenzhen hiring perception engineers. 3D vision, multi-camera fusion, real-time SLAM. $80-150k + relocation.
+
+### Help: MoveIt2 with custom gripper — planning group issue
+URL: https://robohub.ai/en/community#xilxlr5TyZkjw_HZ2nOoa
+Category: help | 5 replies | 9 votes
+
+MoveIt2 Setup Assistant generates a planning group but the gripper action interface doesn't work. URDF has 6 DOF + 1 DOF gripper.

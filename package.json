@@ -1,6 +1,6 @@
 {
   "name": "robohub",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
     "dev": "next dev -p 3000",
@@ -11,7 +11,12 @@
     "db:seed": "tsx src/lib/db/seed.ts",
     "db:studio": "drizzle-kit studio",
     "test": "playwright test",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "seo:generate": "node scripts/generate-seo.mjs",
+    "seo:og": "node scripts/generate-og.cjs",
+    "seo:all": "npm run seo:generate && npm run seo:og",
+    "static:fix": "node scripts/fix-static-routes.mjs",
+    "deploy:prepare": "next build && npm run seo:all && npm run static:fix"
   },
   "dependencies": {
     "@auth/drizzle-adapter": "^1.7.4",

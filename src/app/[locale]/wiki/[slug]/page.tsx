@@ -1,18 +1,45 @@
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, BookOpen, Eye, GitFork, Download, Star } from 'lucide-react';
 import { query, queryOne, run } from '@/lib/db';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import { JsonLd } from '@/components/seo/JsonLd';
 import { getMessages } from '@/lib/messages';
 import { isLocale, type Locale } from '@/lib/i18n';
 import { formatNumber, timeAgo, safeJson } from '@/lib/utils';
+import { pageMeta } from '@/lib/seo';
+import { articleSchema, breadcrumbSchema } from '@/lib/schemas';
 
 export const dynamic = 'auto';
 export async function generateStaticParams() {
   const rows = query<{ slug: string }>(`SELECT slug FROM wiki_pages`);
   return rows.map((r) => ({ slug: r.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string }>;
+}): Promise<Metadata> {
+  const { locale, slug } = await params;
+  if (!isLocale(locale)) return {};
+  const m = getMessages(locale);
+  const p = queryOne<any>(`SELECT title, excerpt, body, category FROM wiki_pages WHERE slug = ?`, [slug]);
+  if (!p) return {};
+  const desc = p.excerpt || p.body.replace(/[#*`>\[\]]/g, '').slice(0, 155);
+  return pageMeta({
+    locale: locale as Locale,
+    path: `wiki/${slug}`,
+    title: p.title,
+    description: desc,
+    type: 'article',
+    keywords: [p.title, p.category, 'robotics', m.wiki.title].filter(Boolean) as string[],
+    publishedTime: p.created_at,
+    modifiedTime: p.updated_at,
+  });
 }
 
 const CATEGORY_LABELS: Record<string, { en: string; zh: string }> = {
@@ -45,8 +72,26 @@ export default async function WikiArticlePage({
   // Related: same category
   const related = query<any>(`SELECT id, title, slug, excerpt FROM wiki_pages WHERE category = ? AND id != ? LIMIT 6`, [page.category, page.id]);
 
+  const ldArticle = articleSchema({
+    locale: locale as Locale,
+    slug: page.slug,
+    title: page.title,
+    description: page.excerpt || page.title,
+    body: page.body,
+    datePublished: page.created_at,
+    dateModified: page.updated_at,
+    contributorCount: page.contributor_count,
+    revisionCount: page.revision_count,
+  });
+  const ldCrumbs = breadcrumbSchema(locale as Locale, `wiki/${page.slug}`, [
+    { name: messages.site.name, path: '' },
+    { name: messages.nav.wiki, path: 'wiki' },
+    { name: page.title, path: `wiki/${page.slug}` },
+  ]);
+
   return (
     <div className="container py-8">
+      <JsonLd data={[ldArticle, ldCrumbs]} />
       <Link href={`${prefix}/wiki`} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground mb-6">
         <ArrowLeft className="w-4 h-4" /> {messages.wiki.title}
       </Link>

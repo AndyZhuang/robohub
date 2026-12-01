@@ -1,6 +1,7 @@
 .next/
 .next-*
 out/
+out-gz/
 node_modules/
 .DS_Store
 *.log
@@ -14,3 +15,4 @@ src/app/**/QADetailClient.tsx.bak
 src/app/**/AboutClient.tsx.bak
 *.bak
 .robohub-deploy-src/
+tsconfig.tsbuildinfo

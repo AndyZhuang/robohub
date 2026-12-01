@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Bot, Github, Twitter, Linkedin, Mail, Heart, Sparkles } from 'lucide-react';
+import { NewsletterForm } from './NewsletterForm';
 
 interface FooterProps {
   locale: string;
@@ -81,16 +82,10 @@ export function Footer({ locale, messages }: FooterProps) {
             <p className="text-sm text-muted-foreground mb-3">
               {locale === 'zh' ? '订阅我们的 newsletter,获取行业最新动态。' : 'Subscribe to our newsletter for industry updates.'}
             </p>
-            <form className="flex gap-2" onSubmit={(e) => e.preventDefault()}>
-              <input
-                type="email"
-                placeholder="you@example.com"
-                className="flex-1 px-3 py-2 text-sm rounded-lg border bg-background focus:outline-none focus:ring-2 focus:ring-primary"
-              />
-              <button type="submit" className="px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm font-medium hover:opacity-90 transition-opacity">
-                →
-              </button>
-            </form>
+            <NewsletterForm
+              placeholder="you@example.com"
+              cta={locale === 'zh' ? '已订阅,感谢!' : 'Subscribed — thank you!'}
+            />
           </div>
         </div>
 

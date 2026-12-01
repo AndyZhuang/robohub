@@ -1,18 +1,48 @@
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, Star, GitFork, Download, Github, ExternalLink, ShoppingCart } from 'lucide-react';
 import { query, queryOne, run } from '@/lib/db';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import { JsonLd } from '@/components/seo/JsonLd';
 import { getMessages } from '@/lib/messages';
 import { isLocale, type Locale } from '@/lib/i18n';
 import { formatNumber, parseTags, timeAgo } from '@/lib/utils';
+import { pageMeta } from '@/lib/seo';
+import { softwareSchema, breadcrumbSchema } from '@/lib/schemas';
 
 export const dynamic = 'auto';
 export async function generateStaticParams() {
   const rows = query<{ slug: string }>(`SELECT slug FROM projects`);
   return rows.map((r) => ({ slug: r.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string }>;
+}): Promise<Metadata> {
+  const { locale, slug } = await params;
+  if (!isLocale(locale)) return {};
+  const m = getMessages(locale);
+  const p = queryOne<any>(
+    `SELECT name, tagline, description, github_url, license, category FROM projects WHERE slug = ?`,
+    [slug]
+  );
+  if (!p) return {};
+  const desc = p.description?.slice(0, 155) || p.tagline || '';
+  return pageMeta({
+    locale: locale as Locale,
+    path: `projects/${slug}`,
+    title: `${p.name} — ${m.project.title}`,
+    description: desc,
+    type: 'article',
+    keywords: [p.name, p.category, p.license, 'open source robotics', m.project.title].filter(Boolean) as string[],
+    publishedTime: p.created_at,
+    modifiedTime: p.updated_at,
+  });
 }
 
 export default async function ProjectDetailPage({
@@ -39,8 +69,28 @@ export default async function ProjectDetailPage({
      FROM products p WHERE p.status = 'active' LIMIT 4`
   );
 
+  const ldCode = softwareSchema({
+    locale: locale as Locale,
+    slug: project.slug,
+    name: project.name,
+    description: project.description || project.tagline || project.name,
+    githubUrl: project.github_url,
+    websiteUrl: project.website_url,
+    license: project.license,
+    stars: project.stars || 0,
+    forks: project.forks || 0,
+    dateCreated: project.created_at,
+    dateModified: project.updated_at,
+  });
+  const ldCrumbs = breadcrumbSchema(locale as Locale, `projects/${project.slug}`, [
+    { name: messages.site.name, path: '' },
+    { name: messages.nav.projects, path: 'projects' },
+    { name: project.name, path: `projects/${project.slug}` },
+  ]);
+
   return (
     <div className="container py-8">
+      <JsonLd data={[ldCode, ldCrumbs]} />
       <Link href={`${prefix}/projects`} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground mb-6">
         <ArrowLeft className="w-4 h-4" /> {messages.project.title}
       </Link>

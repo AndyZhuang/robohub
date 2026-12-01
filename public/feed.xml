@@ -1,0 +1,532 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>RoboHub — Robotics Marketplace, Q&amp;A, Wiki &amp; Open-Source</title>
+  <link>https://robohub.ai</link>
+  <atom:link href="https://robohub.ai/feed.xml" rel="self" type="application/rss+xml" />
+  <description>The global vertical platform for robots. Marketplace, technical Q&amp;A, knowledge base, open-source projects and community.</description>
+  <language>en</language>
+  <lastBuildDate>Mon, 30 Nov 2026 21:39:45 GMT</lastBuildDate>
+  <generator>RoboHub</generator>
+  <item>
+    <title>ROS — Robot Operating System</title>
+    <link>https://robohub.ai/en/wiki/ros-robot-operating-system</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/ros-robot-operating-system</guid>
+    <category>Wiki</category>
+    <description>The de facto standard middleware for robotics. ROS 2 is the active development branch.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>SLAM — Simultaneous Localization and Mapping</title>
+    <link>https://robohub.ai/en/wiki/slam-simultaneous-localization-mapping</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/slam-simultaneous-localization-mapping</guid>
+    <category>Wiki</category>
+    <description>The computational problem of building a map while tracking a robot&apos;s location in it.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Collaborative Robots (Cobots) and ISO/TS 15066 Safety</title>
+    <link>https://robohub.ai/en/wiki/cobots-collaborative-robots-safety</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/cobots-collaborative-robots-safety</guid>
+    <category>Wiki</category>
+    <description>Cobots work alongside humans. Safety standard ISO/TS 15066 defines force, speed, and contact limits.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Unitree G1 Humanoid Robot</title>
+    <link>https://robohub.ai/en/wiki/unitree-g1</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/unitree-g1</guid>
+    <category>Wiki</category>
+    <description>Compact humanoid. 43 DOF. From $17,990. The most affordable full-body humanoid.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Humanoid Robotics State of the Art 2026</title>
+    <link>https://robohub.ai/en/wiki/humanoid-robotics-state-2026</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/humanoid-robotics-state-2026</guid>
+    <category>Wiki</category>
+    <description>The state of humanoid robotics in 2026: companies, technology, market, what&apos;s working, what&apos;s hype.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>China Robotics Ecosystem in 2026</title>
+    <link>https://robohub.ai/en/wiki/china-robotics-ecosystem</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/china-robotics-ecosystem</guid>
+    <category>Wiki</category>
+    <description>Why China is leading the humanoid race. Manufacturers, integrators, supply chain, government support.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Quadruped &amp; Bipedal Locomotion</title>
+    <link>https://robohub.ai/en/wiki/legged-robot-locomotion</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/legged-robot-locomotion</guid>
+    <category>Wiki</category>
+    <description>How do legged robots walk? From ZMP to RL. A deep dive into gait control.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>ROS 2 Nav2 — Autonomous Navigation Stack</title>
+    <link>https://robohub.ai/en/wiki/ros2-nav2</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/ros2-nav2</guid>
+    <category>Wiki</category>
+    <description>How to set up autonomous navigation on your ROS 2 robot. From maps to obstacle avoidance.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>VLA — Vision-Language-Action Models</title>
+    <link>https://robohub.ai/en/wiki/vla-vision-language-action-models</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/vla-vision-language-action-models</guid>
+    <category>Wiki</category>
+    <description>The hottest trend in robot learning. LLMs that output robot actions, end-to-end.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Robot Grippers and End-Effectors</title>
+    <link>https://robohub.ai/en/wiki/robot-graspers-end-effectors</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/robot-graspers-end-effectors</guid>
+    <category>Wiki</category>
+    <description>The end of a robot arm matters more than the arm itself. Types: grippers, suction, magnetic, dexterous hands.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Sim-to-Real Transfer for Robot Learning</title>
+    <link>https://robohub.ai/en/wiki/sim-to-real-transfer</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/sim-to-real-transfer</guid>
+    <category>Wiki</category>
+    <description>Train in simulation, deploy on real robots. The key to scaling robot learning.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Universal Robots Ecosystem &amp; UR+</title>
+    <link>https://robohub.ai/en/wiki/ur-universal-robots-ecosystem</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/ur-universal-robots-ecosystem</guid>
+    <category>Wiki</category>
+    <description>The cobot pioneer. UR+ certification program, PolyScope, URScript, and the largest cobot app store.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Open-Source Robotics: A 2026 Survey</title>
+    <link>https://robohub.ai/en/wiki/open-source-robotics-survey</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/open-source-robotics-survey</guid>
+    <category>Wiki</category>
+    <description>The best open-source robotics projects you can fork, build, and learn from. From humanoids to swarm.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Robotics Investment Landscape 2026</title>
+    <link>https://robohub.ai/en/wiki/robotics-investment-landscape-2026</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/robotics-investment-landscape-2026</guid>
+    <category>Wiki</category>
+    <description>Where the money is going. Embodied AI, humanoids, software, and the funding slowdown.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Chinese Cobot Makers in 2026</title>
+    <link>https://robohub.ai/en/wiki/cobots-china-2026</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/cobots-china-2026</guid>
+    <category>Wiki</category>
+    <description>JAKA, AUBO, Dobot, Realman, Elite. The new wave of affordable cobots.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>KUKA KR C5 Controller</title>
+    <link>https://robohub.ai/en/wiki/kuka-kr-c5</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/kuka-kr-c5</guid>
+    <category>Wiki</category>
+    <description>The latest KUKA robot controller. Faster, more secure, ready for Industry 4.0.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Robot Safety: Common Failures &amp; Pitfalls</title>
+    <link>https://robohub.ai/en/wiki/robot-safety-failures-pitfalls</link>
+    <guid isPermaLink="true">https://robohub.ai/en/wiki/robot-safety-failures-pitfalls</guid>
+    <category>Wiki</category>
+    <description>Real-world lessons from robot deployments. What goes wrong, and how to prevent it.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>How do I control Unitree G1 with ROS2 Jazzy?</title>
+    <link>https://robohub.ai/en/qa/0stSKfi1CnRnQQqIxN02N</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/0stSKfi1CnRnQQqIxN02N</guid>
+    <category>Q&amp;A</category>
+    <description>I just got a Unitree G1 EDU and I&apos;m trying to set up ROS2 control. I&apos;ve installed Unitree SDK2 and the ros2 driver, but I&apos;m getting DDS domain mismatches. Specifically: - Unitree SDK uses Cyclone DDS </description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Best 6-DOF cobot for under $25k with ROS2 support?</title>
+    <link>https://robohub.ai/en/qa/VemqfZXNe6xmxjE7qguuJ</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/VemqfZXNe6xmxjE7qguuJ</guid>
+    <category>Q&amp;A</category>
+    <description>I&apos;m a small automation shop looking for a 6-DOF cobot with: - 5+ kg payload - 800+ mm reach - Native ROS2 support Jazzy - Force/torque sensing - Under $25,000 Considered UR5e, FANUC CRX-10iA, JAKA Zu </description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>KUKA KR 16 R1610 E-stop recovery procedure?</title>
+    <link>https://robohub.ai/en/qa/La39vze8mAXh6myFolg5f</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/La39vze8mAXh6myFolg5f</guid>
+    <category>Q&amp;A</category>
+    <description>After an external E-stop, my KUKA KR 16 R1610 is stuck in &quot;Operator Safety Open&quot; mode. I can jog in T1 but cannot start a program. The teach pendant shows: - $OV_PRO = 10% overridden to 10% - Operator</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Sim-to-Real gap for quadruped locomotion — best practices?</title>
+    <link>https://robohub.ai/en/qa/EqsLlpXSqoFPicEui7K2R</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/EqsLlpXSqoFPicEui7K2R</guid>
+    <category>Q&amp;A</category>
+    <description>Training a quadruped custom 12-DOF design in Isaac Lab with PPO. Sim works great, but real robot falls over after 5-10 steps. Domain randomization: Friction 0.5-1.2, Mass ±20%, Motor gains ±30%, Joint</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>URDF vs MJCF — which to use for new humanoid?</title>
+    <link>https://robohub.ai/en/qa/qxV8ne625Y7o-ICr9KrIA</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/qxV8ne625Y7o-ICr9KrIA</guid>
+    <category>Q&amp;A</category>
+    <description>I&apos;m building a custom humanoid similar to Unitree G1 and need to choose between URDF for ROS/Gazebo and MJCF for MuJoCo/Isaac Lab . URDF pros: ROS native, ros2_control, MoveIt2, more existing tools, s</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>How to integrate LEAP Hand with ROS2 + MoveIt2?</title>
+    <link>https://robohub.ai/en/qa/_A0zfDaBCw_ZQm3CzMiZv</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/_A0zfDaBCw_ZQm3CzMiZv</guid>
+    <category>Q&amp;A</category>
+    <description>I have a LEAP Hand v2 8-DOF and want to control it with MoveIt2 in ROS2 Jazzy. The URDF is published, but MoveIt Setup Assistant doesn&apos;t quite work with the leap_hand repo. Issues: 1. Self-collision: </description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Force-controlled assembly with Universal Robots UR5e + Robotiq FT-300</title>
+    <link>https://robohub.ai/en/qa/61ld5TlFWBMbbYpxv_s-H</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/61ld5TlFWBMbbYpxv_s-H</guid>
+    <category>Q&amp;A</category>
+    <description>Using UR5e + Robotiq FT-300 for force-controlled peg-in-hole. The force values are noisy 15-20 N peak-to-peak and the robot oscillates. Setup: Force mode with force_mode URScript, Stiffness 500 N/m, D</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Boston Dynamics Spot vs Unitree Go2 Pro for university research?</title>
+    <link>https://robohub.ai/en/qa/-myLJjuHl_nSHThz7Cfhw</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/-myLJjuHl_nSHThz7Cfhw</guid>
+    <category>Q&amp;A</category>
+    <description>University research lab budget: ~$200k for a quadruped platform. Options: Spot Explorer $150k, Unitree Go2 Pro $2,800, ANYbotics ANYmal C $200k+, MIT Mini Cheetah custom, Stanford Pupper $1k. For rese</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Isaac Lab vs MuJoCo vs Genesis for humanoid RL training?</title>
+    <link>https://robohub.ai/en/qa/MAF41Iu0zWqLcR-cDRH90</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/MAF41Iu0zWqLcR-cDRH90</guid>
+    <category>Q&amp;A</category>
+    <description>Training a humanoid locomotion policy. Have tried: - Isaac Lab: Best GPU perf RTX 4090, ~50k envs - MuJoCo: Fast, contact-rich, no GPU acceleration on same scale - Genesis new, 2024 : Claims 100x fast</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>AGV vs AMR — which to deploy in warehouse picking?</title>
+    <link>https://robohub.ai/en/qa/7tXRPnFDz7ajt6ZOHP2Fm</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/7tXRPnFDz7ajt6ZOHP2Fm</guid>
+    <category>Q&amp;A</category>
+    <description>Warehouse: 50,000 sq ft, 800 SKUs, e-commerce fulfillment. Need to deploy mobile robots for picking assistance. AGV: Fixed path via magnetic tape/QR. $15k/unit. Predictable but inflexible. AMR: SLAM-b</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Best way to add force/torque control to a hobby servo arm?</title>
+    <link>https://robohub.ai/en/qa/NgMuVgqbonoTZnJZ6G-eg</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/NgMuVgqbonoTZnJZ6G-eg</guid>
+    <category>Q&amp;A</category>
+    <description>I have a 6-DOF arm built from Feetech STS3215 servos. The arm has no force feedback at the joint level. I want to add force/torque control for compliant behavior. Options: 1. Add current sensing INA21</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>DDS domain for multi-robot system — best practice?</title>
+    <link>https://robohub.ai/en/qa/lk9cdesjYCHyVmbahXBXb</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/lk9cdesjYCHyVmbahXBXb</guid>
+    <category>Q&amp;A</category>
+    <description>Running 10 robots in a warehouse, all on same physical network. Need to ensure: 1. Robots don&apos;t see each other&apos;s topics 2. Fleet manager sees all 3. Debugging is possible Current setup: each robot on </description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>ROS 2 on Windows — production viable in 2026?</title>
+    <link>https://robohub.ai/en/qa/k6KRd5wb_AYD9kOWU_Nom</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/k6KRd5wb_AYD9kOWU_Nom</guid>
+    <category>Q&amp;A</category>
+    <description>Evaluating ROS 2 Jazzy on Windows 11 for a customer-facing product. Need long-term support, reliable DDS, real-time, industrial cybersecurity. Production readiness?</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Fourier GR-1 vs Unitree G1 for embodied AI research?</title>
+    <link>https://robohub.ai/en/qa/1Kxbdpn9A7B9LiVhqCk14</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/1Kxbdpn9A7B9LiVhqCk14</guid>
+    <category>Q&amp;A</category>
+    <description>Embodied AI lab, budget ~$100k for a humanoid platform. Options: Fourier GR-1 $50k, Unitree G1 EDU $40k, Fourier GR-2 $80k, AgiBot A2 $60k, Apptronik Apollo not for sale yet . For research on whole-bo</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Tendon-driven vs quasi-direct-drive (QDD) for robot joints?</title>
+    <link>https://robohub.ai/en/qa/H52ZmHFlnKi5Pg7T6Ckrf</link>
+    <guid isPermaLink="true">https://robohub.ai/en/qa/H52ZmHFlnKi5Pg7T6Ckrf</guid>
+    <category>Q&amp;A</category>
+    <description>Designing a custom arm. Two options for joint actuation: Tendon-driven: Like LEAP Hand, RUKA. Decoupled motor and joint, higher compliance. But: cable stretch, friction, harder to control. Good for ha</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Microban — Open-Source 3D-Printable Humanoid</title>
+    <link>https://robohub.ai/en/projects/microban</link>
+    <guid isPermaLink="true">https://robohub.ai/en/projects/microban</guid>
+    <category>Open-Source</category>
+    <description>30cm tall humanoid. $550 BOM. 100% 3D-printable. 19 Dynamixel servos.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>ROBOTO_ORIGIN — DIY Humanoid from Shanghai</title>
+    <link>https://robohub.ai/en/projects/roboto-origin</link>
+    <guid isPermaLink="true">https://robohub.ai/en/projects/roboto-origin</guid>
+    <category>Open-Source</category>
+    <description>Open-source humanoid by RoboParty. ROS2 + Isaac Lab. Taobao-procurable.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>LEAP Hand v2 — Low-Cost Dexterous Hand</title>
+    <link>https://robohub.ai/en/projects/leap-hand-v2</link>
+    <guid isPermaLink="true">https://robohub.ai/en/projects/leap-hand-v2</guid>
+    <category>Open-Source</category>
+    <description>8-DOF dexterous hand. $200 BOM. &lt;2h assembly. RL-ready.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Otto DIY — Build Your Own Robot in 2 Hours</title>
+    <link>https://robohub.ai/en/projects/otto-diy</link>
+    <guid isPermaLink="true">https://robohub.ai/en/projects/otto-diy</guid>
+    <category>Open-Source</category>
+    <description>11cm biped robot. $50 BOM. Arduino Nano. Beginner-friendly.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>robolaunch — Cloud Robotics Platform</title>
+    <link>https://robohub.ai/en/projects/robolaunch</link>
+    <guid isPermaLink="true">https://robohub.ai/en/projects/robolaunch</guid>
+    <category>Open-Source</category>
+    <description>ROS/ROS2 robot fleet management in the cloud. Kubernetes-native.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Transitive — Full-Stack Robotics Framework</title>
+    <link>https://robohub.ai/en/projects/transitive</link>
+    <guid isPermaLink="true">https://robohub.ai/en/projects/transitive</guid>
+    <category>Open-Source</category>
+    <description>Web Components + ROS + cloud sync. Open-source full-stack framework.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>OpenAMR — Open-Source Mobile Robot for SMEs</title>
+    <link>https://robohub.ai/en/projects/openamr</link>
+    <guid isPermaLink="true">https://robohub.ai/en/projects/openamr</guid>
+    <category>Open-Source</category>
+    <description>DIY autonomous mobile robot. $5k BOM. Linorobot + OpenRMF integration.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>URFMP — Universal Robot Fleet Management Platform</title>
+    <link>https://robohub.ai/en/projects/urfmp</link>
+    <guid isPermaLink="true">https://robohub.ai/en/projects/urfmp</guid>
+    <category>Open-Source</category>
+    <description>Stripe of robotics. Multi-vendor fleet management. MIT license.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Aero Hand Open — Tendon-Driven Dexterous Hand</title>
+    <link>https://robohub.ai/en/projects/aero-hand-open</link>
+    <guid isPermaLink="true">https://robohub.ai/en/projects/aero-hand-open</guid>
+    <category>Open-Source</category>
+    <description>7 motors, 16 joints. Tendon-driven. 3D-printable. $300 BOM.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>RUKA Hand — NYU Open-Source 15-DOF Hand</title>
+    <link>https://robohub.ai/en/projects/ruka-hand</link>
+    <guid isPermaLink="true">https://robohub.ai/en/projects/ruka-hand</guid>
+    <category>Open-Source</category>
+    <description>5 fingers, 15 DOF, 11 motors. Tendon-driven. ~$1,300 BOM.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>ORCA Hand — ETH Zurich 17-DOF Hand</title>
+    <link>https://robohub.ai/en/projects/orca-hand</link>
+    <guid isPermaLink="true">https://robohub.ai/en/projects/orca-hand</guid>
+    <category>Open-Source</category>
+    <description>Pop-out joints. Auto-calibration. Auto-tension. 8h assembly. Research-grade.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Robot Market — Open Source E-Commerce Reference</title>
+    <link>https://robohub.ai/en/projects/robot-market</link>
+    <guid isPermaLink="true">https://robohub.ai/en/projects/robot-market</guid>
+    <category>Open-Source</category>
+    <description>Reference e-commerce for robots. React + Express + Redux Toolkit.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>KUKA KR 16 R1610 Arc Welding</title>
+    <link>https://robohub.ai/en/products/kuka-kr-16-r1610-arc-welding</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/kuka-kr-16-r1610-arc-welding</guid>
+    <category>Marketplace</category>
+    <description>6-axis industrial robot. 16kg payload, 1610mm reach. Arc welding specialist.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>ABB IRB 1200 7kg Compact Industrial Arm</title>
+    <link>https://robohub.ai/en/products/abb-irb-1200-7kg-compact-industrial-arm</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/abb-irb-1200-7kg-compact-industrial-arm</guid>
+    <category>Marketplace</category>
+    <description>Compact 7kg payload, 700mm reach. Perfect for small parts assembly.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Universal Robots UR30 Heavy Payload Cobot</title>
+    <link>https://robohub.ai/en/products/universal-robots-ur30-heavy-payload-cobot</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/universal-robots-ur30-heavy-payload-cobot</guid>
+    <category>Marketplace</category>
+    <description>30kg payload collaborative robot. Reach 1300mm. Industry 4.0 ready.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Unitree G1 Humanoid Robot (Basic)</title>
+    <link>https://robohub.ai/en/products/unitree-g1-humanoid-robot-basic</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/unitree-g1-humanoid-robot-basic</guid>
+    <category>Marketplace</category>
+    <description>Compact humanoid. 43 DOF. From $17,990. ROS2 + SDK.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Unitree H2 Humanoid Robot (Full-Scale)</title>
+    <link>https://robohub.ai/en/products/unitree-h2-humanoid-robot-full-scale</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/unitree-h2-humanoid-robot-full-scale</guid>
+    <category>Marketplace</category>
+    <description>Full-scale humanoid successor to H1. Dexterous hands. 1.8m tall.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Unitree Go2 Quadruped Robot (Pro)</title>
+    <link>https://robohub.ai/en/products/unitree-go2-quadruped-robot-pro</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/unitree-go2-quadruped-robot-pro</guid>
+    <category>Marketplace</category>
+    <description>4-legged robot dog. LiDAR + 4D radar. ROS2 ready. $2,800.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Boston Dynamics Spot (Explorer)</title>
+    <link>https://robohub.ai/en/products/boston-dynamics-spot-explorer</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/boston-dynamics-spot-explorer</guid>
+    <category>Marketplace</category>
+    <description>Industry-grade quadruped. $150k+ payload tested. Trusted by BP, NASA.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Fourier GR-1 Humanoid Robot</title>
+    <link>https://robohub.ai/en/products/fourier-gr-1-humanoid-robot</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/fourier-gr-1-humanoid-robot</guid>
+    <category>Marketplace</category>
+    <description>Chinese humanoid with 44 DOF. Force-controlled. Healthcare origin.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Pudu BellaBot Pro Service Robot</title>
+    <link>https://robohub.ai/en/products/pudu-bellabot-pro-service-robot</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/pudu-bellabot-pro-service-robot</guid>
+    <category>Marketplace</category>
+    <description>Premium food delivery robot. Multi-robot coordination. Used in 60+ countries.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>AgiBot 远征 A2 Humanoid Robot</title>
+    <link>https://robohub.ai/en/products/agibot-a2-humanoid-robot</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/agibot-a2-humanoid-robot</guid>
+    <category>Marketplace</category>
+    <description>智元远征 A2. Industrial-grade humanoid. 49 DOF.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Yaskawa Motoman GP180-120 Industrial Arm</title>
+    <link>https://robohub.ai/en/products/yaskawa-motoman-gp180-120-industrial-arm</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/yaskawa-motoman-gp180-120-industrial-arm</guid>
+    <category>Marketplace</category>
+    <description>Heavy-payload 120kg industrial robot. Material handling, machine tending.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>FANUC CRX-10iA/L Collaborative Robot</title>
+    <link>https://robohub.ai/en/products/fanuc-crx-10ial-collaborative-robot</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/fanuc-crx-10ial-collaborative-robot</guid>
+    <category>Marketplace</category>
+    <description>FANUC cobot. 10kg payload, 1418mm reach. Easy drag-to-teach.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>UBTECH Walker S2 Industrial Humanoid</title>
+    <link>https://robohub.ai/en/products/ubtech-walker-s2-industrial-humanoid</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/ubtech-walker-s2-industrial-humanoid</guid>
+    <category>Marketplace</category>
+    <description>Walker S2 humanoid. Auto battery swap. 52 DOF. AutoFactory ready.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>DJI Matrice 350 RTK Industrial Drone</title>
+    <link>https://robohub.ai/en/products/dji-matrice-350-rtk-industrial-drone</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/dji-matrice-350-rtk-industrial-drone</guid>
+    <category>Marketplace</category>
+    <description>Flagship industrial drone. 55-min flight. IP55 rated. Payload interchangeable.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Elephant Robotics myCobot 280 Pi</title>
+    <link>https://robohub.ai/en/products/elephant-robotics-mycobot-280-pi</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/elephant-robotics-mycobot-280-pi</guid>
+    <category>Marketplace</category>
+    <description>6-DOF desktop cobot. Raspberry Pi 4B built-in. ROS2 ready. $999.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Omron TM12S Cobot with Vision</title>
+    <link>https://robohub.ai/en/products/omron-tm12s-cobot-with-vision</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/omron-tm12s-cobot-with-vision</guid>
+    <category>Marketplace</category>
+    <description>12kg cobot with integrated vision. Up to 1300mm reach.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Used ABB IRB 6640 235kg Heavy Industrial</title>
+    <link>https://robohub.ai/en/products/used-abb-irb-6640-235kg-heavy-industrial</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/used-abb-irb-6640-235kg-heavy-industrial</guid>
+    <category>Marketplace</category>
+    <description>Used heavy industrial robot. 235kg payload. Tested with warranty.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Techman TM5-700 Collaborative Robot</title>
+    <link>https://robohub.ai/en/products/techman-tm5-700-collaborative-robot</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/techman-tm5-700-collaborative-robot</guid>
+    <category>Marketplace</category>
+    <description>Compact 6kg cobot. Integrated vision system. TMflow software.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Realman RM75-B 7-DOF Cobot Arm</title>
+    <link>https://robohub.ai/en/products/realman-rm75-b-7-dof-cobot-arm</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/realman-rm75-b-7-dof-cobot-arm</guid>
+    <category>Marketplace</category>
+    <description>Ultra-low-cost 7-DOF cobot. 5kg payload. 610mm reach. ROS2 ready.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>Used FANUC M-16iB 20kg Industrial Arm</title>
+    <link>https://robohub.ai/en/products/used-fanuc-m-16ib-20kg-industrial-arm</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/used-fanuc-m-16ib-20kg-industrial-arm</guid>
+    <category>Marketplace</category>
+    <description>Used FANUC M-16iB. 20kg payload, 1667mm reach. R-30iA controller.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+  <item>
+    <title>DJI Robomaster EP Core Educational Robot</title>
+    <link>https://robohub.ai/en/products/dji-robomaster-ep-core-educational-robot</link>
+    <guid isPermaLink="true">https://robohub.ai/en/products/dji-robomaster-ep-core-educational-robot</guid>
+    <category>Marketplace</category>
+    <description>Educational ground robot. Mecanum wheels. 4WD. Python/ROS ready.</description>
+    <pubDate>Tue, 25 Aug 2026 16:17:49 GMT</pubDate>
+  </item>
+</channel>
+</rss>

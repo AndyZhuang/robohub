@@ -1,7 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'export',
+  trailingSlash: true,
+  images: { unoptimized: true },
   experimental: { serverActions: { bodySizeLimit: '5mb' } },
-  images: { remotePatterns: [{ protocol: 'https', hostname: '**' }] },
   eslint: { ignoreDuringBuilds: true },
   typescript: { ignoreBuildErrors: false },
 };

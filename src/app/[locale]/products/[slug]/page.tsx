@@ -1,18 +1,52 @@
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, MessageSquare, BookOpen, Code2, MapPin, Calendar, Package, Tag } from 'lucide-react';
 import { query, queryOne, run } from '@/lib/db';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { JsonLd } from '@/components/seo/JsonLd';
 import { getMessages } from '@/lib/messages';
 import { isLocale, type Locale } from '@/lib/i18n';
 import { formatPrice, safeJson, parseTags, timeAgo } from '@/lib/utils';
+import { pageMeta } from '@/lib/seo';
+import { productSchema, breadcrumbSchema } from '@/lib/schemas';
 
 export const dynamic = 'auto';
 export async function generateStaticParams() {
   const rows = query<{ slug: string }>(`SELECT slug FROM products WHERE status = 'active'`);
   return rows.map((r) => ({ slug: r.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; slug: string }>;
+}): Promise<Metadata> {
+  const { locale, slug } = await params;
+  if (!isLocale(locale)) return {};
+  const m = getMessages(locale);
+  const p = queryOne<any>(
+    `SELECT p.*, b.name as brand_name, c.name as category_name
+     FROM products p
+     LEFT JOIN brands b ON p.brand_id = b.id
+     LEFT JOIN categories c ON p.category_id = c.id
+     WHERE p.slug = ?`,
+    [slug]
+  );
+  if (!p) return {};
+  const desc = p.description?.slice(0, 155) || p.tagline || '';
+  const tags = parseTags(p.tags);
+  return pageMeta({
+    locale: locale as Locale,
+    path: `products/${slug}`,
+    title: `${p.name} — ${p.brand_name || ''} ${m.product.title}`.trim(),
+    description: desc,
+    type: 'website',
+    keywords: [p.name, p.model, p.brand_name, p.category_name, ...tags].filter(Boolean) as string[],
+    modifiedTime: p.updated_at,
+  });
 }
 
 export default async function ProductDetailPage({
@@ -84,8 +118,30 @@ export default async function ProductDetailPage({
     );
   }
 
+  const ldProduct = productSchema({
+    locale: locale as Locale,
+    slug: product.slug,
+    name: product.name,
+    description: product.description || product.tagline || product.name,
+    brand: product.brand_name || 'RoboHub',
+    category: product.category_name || 'Robot',
+    price: product.price,
+    currency: product.currency || 'USD',
+    condition: product.condition,
+    location: product.location,
+    rating: product.rating,
+    reviewCount: product.review_count,
+    dateModified: product.updated_at,
+  });
+  const ldCrumbs = breadcrumbSchema(locale as Locale, `products/${product.slug}`, [
+    { name: messages.site.name, path: '' },
+    { name: messages.nav.products, path: 'products' },
+    { name: product.name, path: `products/${product.slug}` },
+  ]);
+
   return (
     <div className="container py-8">
+      <JsonLd data={[ldProduct, ldCrumbs]} />
       <Link href={`${prefix}/products`} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground mb-6 group">
         <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" /> {messages.product.all_products}
       </Link>

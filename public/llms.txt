@@ -1,0 +1,128 @@
+# RoboHub
+
+> RoboHub is the global vertical platform for the robotics industry. It combines five modules in one place: a **marketplace** for new/used/refurbished robots and components, a technical **Q&A forum**, a community-maintained **knowledge base (wiki)**, a catalogue of **open-source robotics projects**, and a **community** for discussions, showcases, help, news and jobs. Content is available in English, Chinese, Japanese and Korean.
+
+RoboHub answers practical questions that buyers, integrators, researchers and makers actually ask: which robot arm fits a 5kg payload under $20k, how to control Unitree G1 over ROS 2, what the current humanoid landscape looks like, which open-source arms can be forked.
+
+## What RoboHub is used for
+- Sourcing industrial arms, cobots, humanoids, quadrupeds, drones, grippers and software
+- Troubleshooting ROS 2 / DDS / sim-to-real / joint design problems with peer answers
+- Learning robotics standards, kinematics, SLAM, VLA models and safety norms
+- Discovering and forking open-source robotics projects
+- Hiring robotics engineers and finding collaborators
+
+## Marketplace — robots & components
+- [KUKA KR 16 R1610 Arc Welding](https://robohub.ai/en/products/kuka-kr-16-r1610-arc-welding): 6-axis industrial robot. 16kg payload, 1610mm reach. Arc welding specialist. (USD 21500, refurbished)
+- [ABB IRB 1200 7kg Compact Industrial Arm](https://robohub.ai/en/products/abb-irb-1200-7kg-compact-industrial-arm): Compact 7kg payload, 700mm reach. Perfect for small parts assembly. (USD 38000, new)
+- [Universal Robots UR30 Heavy Payload Cobot](https://robohub.ai/en/products/universal-robots-ur30-heavy-payload-cobot): 30kg payload collaborative robot. Reach 1300mm. Industry 4.0 ready. (USD 46500, new)
+- [Unitree G1 Humanoid Robot (Basic)](https://robohub.ai/en/products/unitree-g1-humanoid-robot-basic): Compact humanoid. 43 DOF. From $17,990. ROS2 + SDK. (USD 17990, new)
+- [Unitree H2 Humanoid Robot (Full-Scale)](https://robohub.ai/en/products/unitree-h2-humanoid-robot-full-scale): Full-scale humanoid successor to H1. Dexterous hands. 1.8m tall. (USD 29900, new)
+- [Unitree Go2 Quadruped Robot (Pro)](https://robohub.ai/en/products/unitree-go2-quadruped-robot-pro): 4-legged robot dog. LiDAR + 4D radar. ROS2 ready. $2,800. (USD 2800, new)
+- [Boston Dynamics Spot (Explorer)](https://robohub.ai/en/products/boston-dynamics-spot-explorer): Industry-grade quadruped. $150k+ payload tested. Trusted by BP, NASA. (USD 150000, new)
+- [Fourier GR-1 Humanoid Robot](https://robohub.ai/en/products/fourier-gr-1-humanoid-robot): Chinese humanoid with 44 DOF. Force-controlled. Healthcare origin. (USD 25000, new)
+- [Pudu BellaBot Pro Service Robot](https://robohub.ai/en/products/pudu-bellabot-pro-service-robot): Premium food delivery robot. Multi-robot coordination. Used in 60+ countries. (USD 12000, new)
+- [AgiBot 远征 A2 Humanoid Robot](https://robohub.ai/en/products/agibot-a2-humanoid-robot): 智元远征 A2. Industrial-grade humanoid. 49 DOF. (USD 35000, new)
+- [Yaskawa Motoman GP180-120 Industrial Arm](https://robohub.ai/en/products/yaskawa-motoman-gp180-120-industrial-arm): Heavy-payload 120kg industrial robot. Material handling, machine tending. (USD 58000, new)
+- [FANUC CRX-10iA/L Collaborative Robot](https://robohub.ai/en/products/fanuc-crx-10ial-collaborative-robot): FANUC cobot. 10kg payload, 1418mm reach. Easy drag-to-teach. (USD 35000, new)
+- [UBTECH Walker S2 Industrial Humanoid](https://robohub.ai/en/products/ubtech-walker-s2-industrial-humanoid): Walker S2 humanoid. Auto battery swap. 52 DOF. AutoFactory ready. (USD 42000, new)
+- [DJI Matrice 350 RTK Industrial Drone](https://robohub.ai/en/products/dji-matrice-350-rtk-industrial-drone): Flagship industrial drone. 55-min flight. IP55 rated. Payload interchangeable. (USD 13200, new)
+- [Elephant Robotics myCobot 280 Pi](https://robohub.ai/en/products/elephant-robotics-mycobot-280-pi): 6-DOF desktop cobot. Raspberry Pi 4B built-in. ROS2 ready. $999. (USD 999, new)
+- [Omron TM12S Cobot with Vision](https://robohub.ai/en/products/omron-tm12s-cobot-with-vision): 12kg cobot with integrated vision. Up to 1300mm reach. (USD 32000, new)
+- [Used ABB IRB 6640 235kg Heavy Industrial](https://robohub.ai/en/products/used-abb-irb-6640-235kg-heavy-industrial): Used heavy industrial robot. 235kg payload. Tested with warranty. (USD 48000, used)
+- [Techman TM5-700 Collaborative Robot](https://robohub.ai/en/products/techman-tm5-700-collaborative-robot): Compact 6kg cobot. Integrated vision system. TMflow software. (USD 22000, new)
+- [Realman RM75-B 7-DOF Cobot Arm](https://robohub.ai/en/products/realman-rm75-b-7-dof-cobot-arm): Ultra-low-cost 7-DOF cobot. 5kg payload. 610mm reach. ROS2 ready. (USD 3800, new)
+- [Used FANUC M-16iB 20kg Industrial Arm](https://robohub.ai/en/products/used-fanuc-m-16ib-20kg-industrial-arm): Used FANUC M-16iB. 20kg payload, 1667mm reach. R-30iA controller. (USD 18500, used)
+- [DJI Robomaster EP Core Educational Robot](https://robohub.ai/en/products/dji-robomaster-ep-core-educational-robot): Educational ground robot. Mecanum wheels. 4WD. Python/ROS ready. (USD 750, new)
+
+## Knowledge base — robotics wiki
+- [ROS — Robot Operating System](https://robohub.ai/en/wiki/ros-robot-operating-system): The de facto standard middleware for robotics. ROS 2 is the active development branch.
+- [SLAM — Simultaneous Localization and Mapping](https://robohub.ai/en/wiki/slam-simultaneous-localization-mapping): The computational problem of building a map while tracking a robot's location in it.
+- [Collaborative Robots (Cobots) and ISO/TS 15066 Safety](https://robohub.ai/en/wiki/cobots-collaborative-robots-safety): Cobots work alongside humans. Safety standard ISO/TS 15066 defines force, speed, and contact limits.
+- [Unitree G1 Humanoid Robot](https://robohub.ai/en/wiki/unitree-g1): Compact humanoid. 43 DOF. From $17,990. The most affordable full-body humanoid.
+- [Humanoid Robotics State of the Art 2026](https://robohub.ai/en/wiki/humanoid-robotics-state-2026): The state of humanoid robotics in 2026: companies, technology, market, what's working, what's hype.
+- [China Robotics Ecosystem in 2026](https://robohub.ai/en/wiki/china-robotics-ecosystem): Why China is leading the humanoid race. Manufacturers, integrators, supply chain, government support.
+- [Quadruped & Bipedal Locomotion](https://robohub.ai/en/wiki/legged-robot-locomotion): How do legged robots walk? From ZMP to RL. A deep dive into gait control.
+- [ROS 2 Nav2 — Autonomous Navigation Stack](https://robohub.ai/en/wiki/ros2-nav2): How to set up autonomous navigation on your ROS 2 robot. From maps to obstacle avoidance.
+- [VLA — Vision-Language-Action Models](https://robohub.ai/en/wiki/vla-vision-language-action-models): The hottest trend in robot learning. LLMs that output robot actions, end-to-end.
+- [Robot Grippers and End-Effectors](https://robohub.ai/en/wiki/robot-graspers-end-effectors): The end of a robot arm matters more than the arm itself. Types: grippers, suction, magnetic, dexterous hands.
+- [Sim-to-Real Transfer for Robot Learning](https://robohub.ai/en/wiki/sim-to-real-transfer): Train in simulation, deploy on real robots. The key to scaling robot learning.
+- [Universal Robots Ecosystem & UR+](https://robohub.ai/en/wiki/ur-universal-robots-ecosystem): The cobot pioneer. UR+ certification program, PolyScope, URScript, and the largest cobot app store.
+- [Open-Source Robotics: A 2026 Survey](https://robohub.ai/en/wiki/open-source-robotics-survey): The best open-source robotics projects you can fork, build, and learn from. From humanoids to swarm.
+- [Robotics Investment Landscape 2026](https://robohub.ai/en/wiki/robotics-investment-landscape-2026): Where the money is going. Embodied AI, humanoids, software, and the funding slowdown.
+- [Chinese Cobot Makers in 2026](https://robohub.ai/en/wiki/cobots-china-2026): JAKA, AUBO, Dobot, Realman, Elite. The new wave of affordable cobots.
+- [KUKA KR C5 Controller](https://robohub.ai/en/wiki/kuka-kr-c5): The latest KUKA robot controller. Faster, more secure, ready for Industry 4.0.
+- [Robot Safety: Common Failures & Pitfalls](https://robohub.ai/en/wiki/robot-safety-failures-pitfalls): Real-world lessons from robot deployments. What goes wrong, and how to prevent it.
+
+## Q&A — technical questions with accepted answers
+- [How do I control Unitree G1 with ROS2 Jazzy?](https://robohub.ai/en/qa/0stSKfi1CnRnQQqIxN02N): 2 answers, 42 votes
+- [Best 6-DOF cobot for under $25k with ROS2 support?](https://robohub.ai/en/qa/VemqfZXNe6xmxjE7qguuJ): 3 answers, 38 votes
+- [KUKA KR 16 R1610 E-stop recovery procedure?](https://robohub.ai/en/qa/La39vze8mAXh6myFolg5f): 1 answers, 27 votes
+- [Sim-to-Real gap for quadruped locomotion — best practices?](https://robohub.ai/en/qa/EqsLlpXSqoFPicEui7K2R): 2 answers, 51 votes
+- [URDF vs MJCF — which to use for new humanoid?](https://robohub.ai/en/qa/qxV8ne625Y7o-ICr9KrIA): 2 answers, 35 votes
+- [How to integrate LEAP Hand with ROS2 + MoveIt2?](https://robohub.ai/en/qa/_A0zfDaBCw_ZQm3CzMiZv): 1 answers, 22 votes
+- [Force-controlled assembly with Universal Robots UR5e + Robotiq FT-300](https://robohub.ai/en/qa/61ld5TlFWBMbbYpxv_s-H): 2 answers, 31 votes
+- [Boston Dynamics Spot vs Unitree Go2 Pro for university research?](https://robohub.ai/en/qa/-myLJjuHl_nSHThz7Cfhw): 3 answers, 44 votes
+- [Isaac Lab vs MuJoCo vs Genesis for humanoid RL training?](https://robohub.ai/en/qa/MAF41Iu0zWqLcR-cDRH90): 2 answers, 39 votes
+- [AGV vs AMR — which to deploy in warehouse picking?](https://robohub.ai/en/qa/7tXRPnFDz7ajt6ZOHP2Fm): 2 answers, 28 votes
+- [Best way to add force/torque control to a hobby servo arm?](https://robohub.ai/en/qa/NgMuVgqbonoTZnJZ6G-eg): 1 answers, 19 votes
+- [DDS domain for multi-robot system — best practice?](https://robohub.ai/en/qa/lk9cdesjYCHyVmbahXBXb): 1 answers, 25 votes
+- [ROS 2 on Windows — production viable in 2026?](https://robohub.ai/en/qa/k6KRd5wb_AYD9kOWU_Nom): 1 answers, 18 votes
+- [Fourier GR-1 vs Unitree G1 for embodied AI research?](https://robohub.ai/en/qa/1Kxbdpn9A7B9LiVhqCk14): 2 answers, 33 votes
+- [Tendon-driven vs quasi-direct-drive (QDD) for robot joints?](https://robohub.ai/en/qa/H52ZmHFlnKi5Pg7T6Ckrf): 1 answers, 26 votes
+
+## Open-source projects
+- [Microban — Open-Source 3D-Printable Humanoid](https://robohub.ai/en/projects/microban): 30cm tall humanoid. $550 BOM. 100% 3D-printable. 19 Dynamixel servos. (MIT, 2400 stars) — https://github.com/Rhoban/microban
+- [ROBOTO_ORIGIN — DIY Humanoid from Shanghai](https://robohub.ai/en/projects/roboto-origin): Open-source humanoid by RoboParty. ROS2 + Isaac Lab. Taobao-procurable. (Apache-2.0, 1850 stars) — https://github.com/Roboparty/roboto_origin
+- [LEAP Hand v2 — Low-Cost Dexterous Hand](https://robohub.ai/en/projects/leap-hand-v2): 8-DOF dexterous hand. $200 BOM. <2h assembly. RL-ready. (MIT, 1200 stars) — https://github.com/leap-hand/LEAP_Hand
+- [Otto DIY — Build Your Own Robot in 2 Hours](https://robohub.ai/en/projects/otto-diy): 11cm biped robot. $50 BOM. Arduino Nano. Beginner-friendly. (CC-BY-SA-4.0, 980 stars) — https://github.com/OttoDIY/Otto
+- [robolaunch — Cloud Robotics Platform](https://robohub.ai/en/projects/robolaunch): ROS/ROS2 robot fleet management in the cloud. Kubernetes-native. (Apache-2.0, 420 stars) — https://github.com/robolaunch/robolaunch
+- [Transitive — Full-Stack Robotics Framework](https://robohub.ai/en/projects/transitive): Web Components + ROS + cloud sync. Open-source full-stack framework. (Apache-2.0, 580 stars) — https://github.com/transitiverobotics/transitive
+- [OpenAMR — Open-Source Mobile Robot for SMEs](https://robohub.ai/en/projects/openamr): DIY autonomous mobile robot. $5k BOM. Linorobot + OpenRMF integration. (MIT, 310 stars) — https://github.com/openAMRobot/OpenAMR
+- [URFMP — Universal Robot Fleet Management Platform](https://robohub.ai/en/projects/urfmp): Stripe of robotics. Multi-vendor fleet management. MIT license. (MIT, 220 stars) — https://github.com/djmorgan26/urfmp
+- [Aero Hand Open — Tendon-Driven Dexterous Hand](https://robohub.ai/en/projects/aero-hand-open): 7 motors, 16 joints. Tendon-driven. 3D-printable. $300 BOM. (MIT, 480 stars) — https://github.com/TetherIA/aero-hand-open
+- [RUKA Hand — NYU Open-Source 15-DOF Hand](https://robohub.ai/en/projects/ruka-hand): 5 fingers, 15 DOF, 11 motors. Tendon-driven. ~$1,300 BOM. (MIT, 720 stars) — https://github.com/nyu-robotics-hand/ruka-hand
+- [ORCA Hand — ETH Zurich 17-DOF Hand](https://robohub.ai/en/projects/orca-hand): Pop-out joints. Auto-calibration. Auto-tension. 8h assembly. Research-grade. (MIT, 950 stars) — https://github.com/orcahand/orca-hand
+- [Robot Market — Open Source E-Commerce Reference](https://robohub.ai/en/projects/robot-market): Reference e-commerce for robots. React + Express + Redux Toolkit. (MIT, 18 stars) — https://github.com/nagac121/robot-market
+
+## Robot brands
+- [KUKA](https://robohub.ai/en/brands/kuka): Germany — German industrial robot leader. KR series & LBR iiwa cobot.
+- [ABB](https://robohub.ai/en/brands/abb): Switzerland — Swiss-Swedish multinational. IRB series & GoFa cobots.
+- [FANUC](https://robohub.ai/en/brands/fanuc): Japan — Japanese industrial robot giant. CRX cobot series.
+- [Yaskawa](https://robohub.ai/en/brands/yaskawa): Japan — Motoman industrial & HC cobot series.
+- [Universal Robots](https://robohub.ai/en/brands/universal-robots): Denmark — Cobot pioneer. UR3e / UR5e / UR10e / UR20 / UR30.
+- [Unitree Robotics](https://robohub.ai/en/brands/unitree-robotics): China — Quadruped & humanoid leader. Go2 / B2 / G1 / H1 / H2.
+- [Fourier Intelligence](https://robohub.ai/en/brands/fourier-intelligence): China — GR-1 / GR-2 humanoid, rehabilitation robotics.
+- [AgiBot](https://robohub.ai/en/brands/agibot): China — 智元机器—  远征 A2 / 灵犀 X2 / Genie.
+- [Agility Robotics](https://robohub.ai/en/brands/agility-robotics): USA — Digit humanoid for logistics.
+- [Apptronik](https://robohub.ai/en/brands/apptronik): USA — Apollo humanoid for industry.
+- [Figure AI](https://robohub.ai/en/brands/figure-ai): USA — Figure 01 / 02 humanoid.
+- [Boston Dynamics](https://robohub.ai/en/brands/boston-dynamics): USA — Spot quadruped, Atlas humanoid.
+- [UBTECH](https://robohub.ai/en/brands/ubtech): China — Walker humanoid, education robots.
+- [Pudu Robotics](https://robohub.ai/en/brands/pudu-robotics): China — BellaBot / KettyBot / FlashBot service robots.
+- [Elephant Robotics](https://robohub.ai/en/brands/elephant-robotics): China — myCobot / myArm / Mercury arms.
+- [Realman](https://robohub.ai/en/brands/realman): China — 越疆. Dobot arms.
+- [Techman Robot](https://robohub.ai/en/brands/techman-robot): Taiwan — TM cobot series.
+- [Omron](https://robohub.ai/en/brands/omron): Japan — TM collaborative robots.
+- [DJI](https://robohub.ai/en/brands/dji): China — Drone leader. Agras / Mavic / Matrice.
+- [Rokae](https://robohub.ai/en/brands/rokae): China — Industrial & collaborative robots.
+- [JAKA Robotics](https://robohub.ai/en/brands/jaka-robotics): China — 节卡. Mini & Zu cobots.
+- [Aubo Robotics](https://robohub.ai/en/brands/aubo-robotics): China — 遨博. i-series cobots.
+- [Estun](https://robohub.ai/en/brands/estun): China — Industrial robots & motion control.
+- [InMoov](https://robohub.ai/en/brands/inmoov): France — Open-source 3D-printable humanoid.
+
+## Optional
+- [Full text corpus (llms-full.txt)](https://robohub.ai/llms-full.txt): every wiki article, question, answer and product spec in plain text, for RAG and model ingestion.
+- [Sitemap](https://robohub.ai/sitemap.xml): every URL across all four languages.
+- [JSON-LD structured data](https://robohub.ai/en): Product, TechArticle, QAPage, SoftwareSourceCode and BreadcrumbList schemas are embedded on every detail page.
+- [AI assistant](https://robohub.ai/en/ai): a local rule-based assistant that parses category, payload, DOF, price and research intent from natural language.
+- [RSS feed](https://robohub.ai/feed.xml): latest content.
+
+## Languages
+- English: https://robohub.ai/en
+- 中文: https://robohub.ai/zh
+- 日本語: https://robohub.ai/ja
+- 한국어: https://robohub.ai/ko
+
+## Optional
+- [Contact](https://robohub.ai/en/about/contact)
+- [About RoboHub](https://robohub.ai/en/about)

@@ -1,18 +1,45 @@
 import Link from 'next/link';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, Eye, TrendingUp, CheckCircle, ThumbsUp } from 'lucide-react';
 import { query, queryOne, run } from '@/lib/db';
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import { JsonLd } from '@/components/seo/JsonLd';
 import { getMessages } from '@/lib/messages';
 import { isLocale, type Locale } from '@/lib/i18n';
 import { timeAgo, parseTags } from '@/lib/utils';
+import { pageMeta } from '@/lib/seo';
+import { qapageSchema, breadcrumbSchema } from '@/lib/schemas';
 
 export const dynamic = 'force-static';
 export async function generateStaticParams() {
   const rows = query<{ id: string }>(`SELECT id FROM questions`);
   return rows.map((r) => ({ id: r.id }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string; id: string }>;
+}): Promise<Metadata> {
+  const { locale, id } = await params;
+  if (!isLocale(locale)) return {};
+  const m = getMessages(locale);
+  const q = queryOne<any>(`SELECT title, body, tags FROM questions WHERE id = ?`, [id]);
+  if (!q) return {};
+  const desc = q.body.replace(/\s+/g, ' ').slice(0, 155);
+  return pageMeta({
+    locale: locale as Locale,
+    path: `qa/${id}`,
+    title: q.title,
+    description: desc,
+    type: 'article',
+    keywords: parseTags(q.tags).concat(['robotics Q&A', m.qa.title]),
+    publishedTime: q.created_at,
+    modifiedTime: q.updated_at,
+  });
 }
 
 export default async function QuestionDetailPage({
@@ -33,8 +60,32 @@ export default async function QuestionDetailPage({
 
   const qTags = parseTags(question.tags);
 
+  const ldQa = qapageSchema({
+    locale: locale as Locale,
+    id: question.id,
+    title: question.title,
+    body: question.body,
+    dateCreated: question.created_at,
+    voteCount: question.vote_count,
+    answerCount: question.answer_count,
+    tags: qTags,
+    answers: answers.map((a: any) => ({
+      body: a.body,
+      dateCreated: a.created_at,
+      voteCount: a.vote_count,
+      accepted: !!a.is_accepted,
+      author: a.author_name || undefined,
+    })),
+  });
+  const ldCrumbs = breadcrumbSchema(locale as Locale, `qa/${question.id}`, [
+    { name: messages.site.name, path: '' },
+    { name: messages.nav.qa, path: 'qa' },
+    { name: question.title, path: `qa/${question.id}` },
+  ]);
+
   return (
     <div className="container py-8">
+      <JsonLd data={[ldQa, ldCrumbs]} />
       <Link href={`${prefix}/qa`} className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground mb-6">
         <ArrowLeft className="w-4 h-4" /> {messages.qa.title}
       </Link>
