@@ -17,7 +17,10 @@
     "seo:all": "npm run seo:generate && npm run seo:og",
     "static:fix": "node scripts/fix-static-routes.mjs",
     "build:export": "node scripts/build-export.mjs",
-    "deploy:prepare": "npm run build:export"
+    "build:standalone": "node scripts/build-standalone.mjs",
+    "deploy:prepare": "npm run build:export",
+    "deploy:cf": "node scripts/prepare-cloudflare.mjs",
+    "deploy:vps": "node scripts/prepare-vps.mjs"
   },
   "dependencies": {
     "@auth/drizzle-adapter": "^1.7.4",

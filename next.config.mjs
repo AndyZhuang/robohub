@@ -1,9 +1,12 @@
 /** @type {import('next').NextConfig} */
 const isExport = process.env.NEXT_OUTPUT === 'export';
+const isStandalone = process.env.NEXT_OUTPUT === 'standalone';
 
 const nextConfig = {
-  // Static export mode (for CDN/static hosting) — enable with NEXT_OUTPUT=export
+  // Static export mode (Cloudflare Pages / any CDN) — NEXT_OUTPUT=export
   ...(isExport ? { output: 'export', trailingSlash: true } : {}),
+  // Standalone server output (Docker on a VPS) — NEXT_OUTPUT=standalone
+  ...(isStandalone ? { output: 'standalone' } : {}),
   images: isExport
     ? { unoptimized: true }
     : { remotePatterns: [{ protocol: 'https', hostname: '**' }] },

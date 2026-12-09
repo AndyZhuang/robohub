@@ -1,0 +1,31 @@
+# RoboHub — Caddy reverse proxy with automatic HTTPS.
+# Replace robohub.ai with your real domain before deploying.
+robohub.ai {
+  encode zstd gzip
+
+  # security headers
+  header {
+    Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+    X-Content-Type-Options "nosniff"
+    X-Frame-Options "SAMEORIGIN"
+    Referrer-Policy "strict-origin-when-cross-origin"
+    Permissions-Policy "camera=(), microphone=(), geolocation=()"
+    -Server
+  }
+
+  # AI crawlers get the same content — no cloaking
+  @ai path /llms.txt /llms-full.txt
+  header @ai Cache-Control "public, max-age=3600"
+
+  # static assets — long cache, immutable
+  @static path /_next/* /icon* /og.png /manifest.json
+  header @static Cache-Control "public, max-age=31536000, immutable"
+
+  # HTML — short cache so deploys propagate fast
+  @html {
+    path *.html
+    header Cache-Control "public, max-age=0, must-revalidate"
+  }
+
+  reverse_proxy web:3000
+}
