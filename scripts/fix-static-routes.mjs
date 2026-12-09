@@ -65,7 +65,7 @@ let nested = 0;
     clean(p);
   }
 })(OUT);
-const files = walk(OUT);
-const finalSize = files.reduce((s, f) => s + fs.statSync(f).size, 0);
+const finalFiles = walk(OUT);
+const finalSize = finalFiles.reduce((s, f) => s + fs.statSync(f).size, 0);
 console.log(`cleaned ${nested} nested mirrors`);
-console.log(`FINAL: ${files.length} files, ${(finalSize / 1024 / 1024).toFixed(1)} MB`);
+console.log(`FINAL: ${finalFiles.length} files, ${(finalSize / 1024 / 1024).toFixed(1)} MB`);
